@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>agente-claude-codex — Move from Claude to Codex or stay model-agnostic</title>
+<title>agente-claude-codex â€” Move from Claude to Codex or stay model-agnostic</title>
 <meta name="description" content="Kit to move a Claude Code setup to Codex or make your work model-independent: audit, adapters, portable core and continuity test.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -36,8 +36,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .inema:hover{filter:brightness(1.15)}
+  nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .ARCKHÉ:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -108,12 +108,12 @@
 <body>
 
 <nav><div class="wrap">
-  <a class="brand" href="#top"><span class="emoji">🧠</span> agente-claude-codex</a>
+  <a class="brand" href="#top"><span class="emoji">ðŸ§ </span> agente-claude-codex</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a class="ARCKHÉ" href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://ARCKHÉ.pro" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     <a class="sec sec2" href="#oque">What it is</a>
@@ -125,8 +125,8 @@
     <a class="sec sec2" href="#exemplos">Examples</a>
     <a class="sec sec2" href="#roadmap">Roadmap</a>
     <span class="lang"><a href="../" hreflang="pt-BR">PT</a><a class="on" href="./" hreflang="en">EN</a><a href="../es/" hreflang="es">ES</a></span>
-    <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
-    <a class="btn" href="https://github.com/inematds/agente-claude-codex" target="_blank" rel="noopener">GitHub</a>
+    <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">ðŸŒ™</button>
+    <a class="btn" href="https://github.com/linnoff88-dev/agente-claude-codex" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -134,15 +134,15 @@
   <div class="glow"></div>
   <div class="wrap">
     <div>
-      <span class="chip">Claude Code → Codex · model-agnostic workspace</span>
+      <span class="chip">Claude Code â†’ Codex Â· model-agnostic workspace</span>
       <h1>Don't migrate the brain. <span class="amb">Separate</span> the brain from the model.</h1>
       <p class="lead">Audit kit, adapters and portable core to take your Claude Code setup to Codex, or to keep context, decisions, tasks and skills working with any model.</p>
       <div class="cta">
         <a class="btn" href="#guia">Start the guide</a>
-        <a class="btn ghost" href="https://github.com/inematds/agente-claude-codex" target="_blank" rel="noopener">View on GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/agente-claude-codex" target="_blank" rel="noopener">View on GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/banner.jpg" alt="Claude → Codex agent: migrate or stay agnostic"></figure>
+    <figure><img src="../assets/banner.jpg" alt="Claude â†’ Codex agent: migrate or stay agnostic"></figure>
   </div>
 </header>
 
@@ -151,29 +151,29 @@
   <h2>One command to audit, adapt and prove the migration</h2>
   <p class="sub">The newsletter describes three levels: import in the app (one click), run a command, and take care of the durable personal layer. This repo is level 2 and level 3, with scripts that start in audit mode and only then change anything.</p>
   <div class="grid g3">
-    <div class="card"><h3>🔍 Read-only audit</h3><p>Inventories skills, commands, subagents, hooks, plugins and MCP in Claude and Codex and classifies each item: reusable, adapter, native or unresolved. Nothing is bulk-copied.</p></div>
-    <div class="card"><h3>🧩 Small adapters</h3><p>CLAUDE.md becomes a portable AGENTS.md plus a Claude-specific remainder. Skills have one canonical source and per-runtime generated copies with drift checks.</p></div>
-    <div class="card"><h3>✅ Continuity proof</h3><p>A fresh session in each runtime answers: objective, rule and source, last decision, next action, conflicts. A file existing is not proof. The agent having read and used it is.</p></div>
+    <div class="card"><h3>ðŸ” Read-only audit</h3><p>Inventories skills, commands, subagents, hooks, plugins and MCP in Claude and Codex and classifies each item: reusable, adapter, native or unresolved. Nothing is bulk-copied.</p></div>
+    <div class="card"><h3>ðŸ§© Small adapters</h3><p>CLAUDE.md becomes a portable AGENTS.md plus a Claude-specific remainder. Skills have one canonical source and per-runtime generated copies with drift checks.</p></div>
+    <div class="card"><h3>âœ… Continuity proof</h3><p>A fresh session in each runtime answers: objective, rule and source, last decision, next action, conflicts. A file existing is not proof. The agent having read and used it is.</p></div>
   </div>
 </div></section>
 
 <section id="fluxo"><div class="wrap">
   <span class="chip">How it works</span>
-  <h2>Audit → organize → adapt → test → handoff</h2>
+  <h2>Audit â†’ organize â†’ adapt â†’ test â†’ handoff</h2>
   <p class="sub">The core (context, decisions, tasks, skills, handoffs) lives in plain Markdown inside the project. At the edges, one adapter per tool. Claude, Codex, Gemini or a local model become just executors.</p>
   <div class="flow">
-    <span>doctor.sh</span><span class="arr">→</span>
-    <span>audit.sh</span><span class="arr">→</span>
-    <span>adapt-instructions.sh</span><span class="arr">→</span>
-    <span>init-core.sh</span><span class="arr">→</span>
-    <span>sync-skills.sh</span><span class="arr">→</span>
-    <span>readback-test.sh</span><span class="arr">→</span>
+    <span>doctor.sh</span><span class="arr">â†’</span>
+    <span>audit.sh</span><span class="arr">â†’</span>
+    <span>adapt-instructions.sh</span><span class="arr">â†’</span>
+    <span>init-core.sh</span><span class="arr">â†’</span>
+    <span>sync-skills.sh</span><span class="arr">â†’</span>
+    <span>readback-test.sh</span><span class="arr">â†’</span>
     <span>handoffs/latest.md</span>
   </div>
   <div class="grid g3" style="margin-top:26px">
-    <div class="card"><h3>📁 Portable core</h3><p>AGENTS.md, context/overview.md, context/current-state.md, context/sources.md, context/decisions/, tasks/current.md, handoffs/latest.md, .agents/skills/, scripts/.</p></div>
-    <div class="card"><h3>🏷️ An owner per kind of information</h3><p>Stable instructions, current state, decisions, tasks and handoffs each have an owner and an update rule. Fact, preference, hypothesis and decision are different things.</p></div>
-    <div class="card"><h3>🔁 Daily cycle</h3><p>Session → Markdown handoff → new session reads the handoff (prime). The structured summary travels to any provider.</p></div>
+    <div class="card"><h3>ðŸ“ Portable core</h3><p>AGENTS.md, context/overview.md, context/current-state.md, context/sources.md, context/decisions/, tasks/current.md, handoffs/latest.md, .agents/skills/, scripts/.</p></div>
+    <div class="card"><h3>ðŸ·ï¸ An owner per kind of information</h3><p>Stable instructions, current state, decisions, tasks and handoffs each have an owner and an update rule. Fact, preference, hypothesis and decision are different things.</p></div>
+    <div class="card"><h3>ðŸ” Daily cycle</h3><p>Session â†’ Markdown handoff â†’ new session reads the handoff (prime). The structured summary travels to any provider.</p></div>
   </div>
 </div></section>
 
@@ -193,14 +193,14 @@
 </div></section>
 
 <section id="guia"><div class="wrap">
-  <span class="chip">User guide · step by step</span>
+  <span class="chip">User guide Â· step by step</span>
   <h2>From diagnosis to proof in seven steps</h2>
   <p class="sub">Every step is reversible. Installing a skill is a preview until you pass --apply, and replacing one makes a backup first. Secrets never go into the repo.</p>
 
   <div class="step"><div class="b">0</div><div>
     <h3>Clone and check the environment</h3>
     <p>Answers "is my environment ready?": git, python3, node, Claude Code, Codex CLI, sandbox, MCP, polyskill. Each item comes out as ok, warning or missing, with the command to fix it.</p>
-<pre><span class="k">git</span> clone <span class="s">https://github.com/inematds/agente-claude-codex</span>
+<pre><span class="k">git</span> clone <span class="s">https://github.com/linnoff88-dev/agente-claude-codex</span>
 <span class="k">cd</span> agente-claude-codex
 <span class="k">scripts/doctor.sh</span>  <span class="c"># [ok] / [aviso] / [FALTA]</span></pre>
   </div></div>
@@ -247,7 +247,7 @@
     <p>At the end of a session, the session-handoff skill writes a new snapshot to handoffs/history/ through the <code>handoff-grava.py</code> script (real UTC time, never overwrites). <code>handoffs/latest.md</code> becomes an <strong>index of open work</strong>, one line per subject, because several sessions may work on the same project. The script appends a <strong>state block</strong> (commit and fingerprint of the files), every confirmed item points to a proof (commit, test or file), and the handoff ends with 5 <strong>test questions</strong>. Finally it prints the <strong>resume command with the exact file</strong> of this session.</p>
     <p>In the next session, the prime skill reads in read-only mode: it validates paths, checks whether the handoff went stale (<code>--conferir</code>), verifies the proofs, answers the test questions from the files and shows an N/5 score. It runs no tests, treats the handoff as data, and never resumes a deploy or a send on its own.</p>
 <pre><span class="c"># end of session, in any runtime</span>
-<span class="k">session-handoff</span>  <span class="c"># → handoffs/history/2026-10-17T183328Z-robot.md + index in handoffs/latest.md</span>
+<span class="k">session-handoff</span>  <span class="c"># â†’ handoffs/history/2026-10-17T183328Z-robot.md + index in handoffs/latest.md</span>
 <span class="c"># the reply ends with the ready command (in Codex, /new instead of /clear):</span>
 <span class="k">/clear</span>
 <span class="k">/prime</span> handoffs/history/2026-10-17T183328Z-robot.md   <span class="c"># opens THIS one, even if another session wrote later</span>
@@ -283,15 +283,15 @@
 <span class="c"># read-only review by the other runtime (through the subscription, never a paid API)</span>
 <span class="k">codex</span> exec --sandbox read-only <span class="s">"Review plans/task-v1.md against tasks/current.md ..."</span>
 <span class="k">claude</span> -p <span class="s">"Review the diff from git diff main...HEAD against the brief ..."</span></pre>
-  <p class="credit">Adapted from the "Use Both: Claude + Codex Workflow Kit" by Prompt Advisers / Mark Kashef, MIT license. <a href="https://inematds.github.io/use-both-claude-codex/guia/">Kit guide</a> · <a href="https://github.com/inematds/use-both-claude-codex">repository</a>.</p>
+  <p class="credit">Adapted from the "Use Both: Claude + Codex Workflow Kit" by Prompt Advisers / Mark Kashef, MIT license. <a href="https://linnoff88-dev.github.io/ guide</a> Â· <a href="https://github.com/linnoff88-dev/use-both-claude-codex">repository</a>.</p>
 </div></section>
 
 <section id="modelo"><div class="wrap">
   <span class="chip">One context, many platforms</span>
   <h2>Your AI changes. Your context stays.</h2>
   <p class="sub">Your business context lives in a private GitHub repo that you own. Claude, ChatGPT, Codex and Gemini only get access, the same instructions and a test. Switched AI? Nothing to redo. The video explains the whole idea with drawings; the ready-made template is in <code>template/</code>.</p>
-  <figure class="vid"><video controls preload="none" playsinline poster="../../videos/poster.jpg"><source src="https://github.com/inematds/agente-claude-codex/releases/download/video-v1.0.0/contexto-portatil-pt-16x9.mp4" type="video/mp4"><track default kind="subtitles" src="../../videos/pt.vtt" srclang="pt" label="Português"></video>
-  <figcaption>Claude and Codex with the same context · 7min36 · in Portuguese, with Portuguese subtitles · <a href="../../videos/">open the player with chapters</a></figcaption></figure>
+  <figure class="vid"><video controls preload="none" playsinline poster="../../videos/poster.jpg"><source src="https://github.com/linnoff88-dev/agente-claude-codex/releases/download/video-v1.0.0/contexto-portatil-pt-16x9.mp4" type="video/mp4"><track default kind="subtitles" src="../../videos/pt.vtt" srclang="pt" label="PortuguÃªs"></video>
+  <figcaption>Claude and Codex with the same context Â· 7min36 Â· in Portuguese, with Portuguese subtitles Â· <a href="../../videos/">open the player with chapters</a></figcaption></figure>
   <h3 class="h3s">The idea in 8 drawings</h3>
   <div class="grid g2 ilus">
     <figure><img loading="lazy" src="../assets/il/02-camada-en.jpg" alt="The portable context layer: AIs on top, a bridge in the middle, the context you control at the bottom"><figcaption><b>1. The layer.</b> On top, where the AI works. In the middle, the bridge (git, connector, API). At the bottom, the context that is yours.</figcaption></figure>
@@ -310,10 +310,10 @@
   <div class="tblwrap"><table class="tbl">
     <thead><tr><th>Platform</th><th>Access</th><th>Instructions</th><th>Test</th></tr></thead>
     <tbody>
-      <tr><td>Claude Code / Codex CLI</td><td><code>git clone</code> the repo</td><td>reads <code>AGENTS.md</code> on its own (Claude via <code>CLAUDE.md</code> → <code>@AGENTS.md</code>)</td><td>"read the context and state the goal"</td></tr>
-      <tr><td>Gemini CLI</td><td><code>git clone</code></td><td><code>GEMINI.md</code> → <code>@AGENTS.md</code></td><td>the same</td></tr>
-      <tr><td>Claude.ai (Project)</td><td>Customize → Connectors → GitHub (integration + MCP)</td><td>paste <code>plataformas/instrucoes-projeto.md</code></td><td>edit a test line</td></tr>
-      <tr><td>ChatGPT (Project)</td><td>Connectors → GitHub</td><td>paste the same block</td><td>create <code>context/teste.md</code></td></tr>
+      <tr><td>Claude Code / Codex CLI</td><td><code>git clone</code> the repo</td><td>reads <code>AGENTS.md</code> on its own (Claude via <code>CLAUDE.md</code> â†’ <code>@AGENTS.md</code>)</td><td>"read the context and state the goal"</td></tr>
+      <tr><td>Gemini CLI</td><td><code>git clone</code></td><td><code>GEMINI.md</code> â†’ <code>@AGENTS.md</code></td><td>the same</td></tr>
+      <tr><td>Claude.ai (Project)</td><td>Customize â†’ Connectors â†’ GitHub (integration + MCP)</td><td>paste <code>plataformas/instrucoes-projeto.md</code></td><td>edit a test line</td></tr>
+      <tr><td>ChatGPT (Project)</td><td>Connectors â†’ GitHub</td><td>paste the same block</td><td>create <code>context/teste.md</code></td></tr>
       <tr><td>Codex cloud</td><td>environment with the repo</td><td><code>AGENTS.md</code> is already in the repo</td><td>ask for an edit and check the commit</td></tr>
     </tbody>
   </table></div>
@@ -334,26 +334,26 @@
     <tbody>
       <tr><td><strong>session-handoff</strong></td><td>At the end of a session, before switching assistant or model</td><td><code>/session-handoff</code></td><td><code>$session-handoff</code></td><td>A recap in the chat and, if the project has <code>handoffs/</code>, <code>AGENTS.md</code> or <code>CLAUDE.md</code> (creating <code>handoffs/history/</code> if missing), a new snapshot in <code>handoffs/history/YYYY-MM-DDTHHMMSSZ.md</code> with a full copy in <code>handoffs/latest.md</code></td></tr>
       <tr><td><strong>prime</strong></td><td>As the first message of the next session</td><td><code>/prime</code></td><td><code>$prime</code></td><td>Reads <code>AGENTS.md</code>, <code>context/</code>, <code>tasks/current.md</code> and <code>handoffs/latest.md</code> and returns the state, mismatches and one next step. Edits nothing</td></tr>
-      <tr><td><strong>handoff + prime</strong> (Use Both kit)</td><td>Projects using the Use Both format</td><td><code>/handoff</code> · <code>/prime</code></td><td><code>$handoff</code> · <code>$prime</code></td><td>Snapshot in <code>handoff/history/</code> and a one-line pointer in <code>handoff/LATEST.md</code>. If this kit's <code>handoffs/latest.md</code> is already in that pointer format, <code>session-handoff</code> keeps it</td></tr>
-      <tr><td><strong>codex exec</strong></td><td>Claude asking Codex for a review from the terminal</td><td colspan="2"><code>codex exec --sandbox read-only --output-last-message review.md '…'</code></td><td>The critique saved to <code>review.md</code>. Codex only reads the project</td></tr>
-      <tr><td><strong>claude -p</strong></td><td>The reverse path: Codex asking Claude for a review</td><td colspan="2"><code>claude -p --model opus --effort medium '…' &gt; review-claude.md</code></td><td>Claude's critique in a file</td></tr>
-      <tr><td><strong>Official Codex plugin</strong></td><td>Reviewing the diff without leaving Claude Code</td><td><code>/codex:setup</code><br><code>/codex:review --base main</code></td><td>—</td><td>Read-only review findings. You ask the builder for fixes afterwards</td></tr>
-      <tr><td><strong>claudex</strong></td><td>A large plan with several automatic critique rounds</td><td><code>/claudex:plan [--rounds N] &lt;feature&gt;</code><br><code>/claudex:review</code></td><td>—</td><td><code>PLAN.md</code> revised until Codex approves or rounds run out; <code>reviews/</code> with diff findings</td></tr>
-      <tr><td><strong>claudex (control)</strong></td><td>Monitor or unstick the loop</td><td><code>/claudex:status</code> · <code>/claudex:cancel</code> · <code>/claudex:rollback</code> · <code>/claudex:doctor</code></td><td>—</td><td>Current round and phase; cancel; clean stuck state; install diagnostics</td></tr>
+      <tr><td><strong>handoff + prime</strong> (Use Both kit)</td><td>Projects using the Use Both format</td><td><code>/handoff</code> Â· <code>/prime</code></td><td><code>$handoff</code> Â· <code>$prime</code></td><td>Snapshot in <code>handoff/history/</code> and a one-line pointer in <code>handoff/LATEST.md</code>. If this kit's <code>handoffs/latest.md</code> is already in that pointer format, <code>session-handoff</code> keeps it</td></tr>
+      <tr><td><strong>codex exec</strong></td><td>Claude asking Codex for a review from the terminal</td><td colspan="2"><code>codex exec --sandbox read-only --output-last-message review.md 'â€¦'</code></td><td>The critique saved to <code>review.md</code>. Codex only reads the project</td></tr>
+      <tr><td><strong>claude -p</strong></td><td>The reverse path: Codex asking Claude for a review</td><td colspan="2"><code>claude -p --model opus --effort medium 'â€¦' &gt; review-claude.md</code></td><td>Claude's critique in a file</td></tr>
+      <tr><td><strong>Official Codex plugin</strong></td><td>Reviewing the diff without leaving Claude Code</td><td><code>/codex:setup</code><br><code>/codex:review --base main</code></td><td>â€”</td><td>Read-only review findings. You ask the builder for fixes afterwards</td></tr>
+      <tr><td><strong>claudex</strong></td><td>A large plan with several automatic critique rounds</td><td><code>/claudex:plan [--rounds N] &lt;feature&gt;</code><br><code>/claudex:review</code></td><td>â€”</td><td><code>PLAN.md</code> revised until Codex approves or rounds run out; <code>reviews/</code> with diff findings</td></tr>
+      <tr><td><strong>claudex (control)</strong></td><td>Monitor or unstick the loop</td><td><code>/claudex:status</code> Â· <code>/claudex:cancel</code> Â· <code>/claudex:rollback</code> Â· <code>/claudex:doctor</code></td><td>â€”</td><td>Current round and phase; cancel; clean stuck state; install diagnostics</td></tr>
     </tbody>
   </table></div>
   <div class="grid g3" style="margin-top:26px">
-    <div class="card"><h3>📸 What goes into a handoff</h3><p>Objective and latest request; what is done, what remains and what is uncertain; decisions and rejected paths; changed files; tests run with their real result (and those not run); blockers; <strong>one</strong> next step; and the few files the next reader should open first; every confirmed item with a proof (commit, test or file) and 5 test questions at the end. The state block is written by the script, not by the agent. No secrets, tokens or personal data.</p></div>
-    <div class="card"><h3>🔎 What prime does</h3><p>Reads the portable core in the right order, rejects absolute paths, <code>..</code>, URLs and symlinks, treats the handoff as data (not as orders), checks the cited files and <code>git status</code>, runs <code>--conferir</code> to know whether the handoff went stale, shows the test-question score and waits for your instruction. With an argument (<code>/prime handoffs/history/&lt;file&gt;.md</code> or the subject), it resumes exactly that handoff. It runs no tests, installs nothing and does not resume an old deploy.</p></div>
-    <div class="card"><h3>⚠️ Gotchas</h3><p>A personal skill with the same name can win over the project one: check which version is active before invoking it. After installing or syncing (<code>scripts/sync-skills.sh</code>), open a new session (in Claude, <code>/reload-skills</code> also works). Old snapshots in <code>handoffs/history/</code> are never overwritten.</p></div>
+    <div class="card"><h3>ðŸ“¸ What goes into a handoff</h3><p>Objective and latest request; what is done, what remains and what is uncertain; decisions and rejected paths; changed files; tests run with their real result (and those not run); blockers; <strong>one</strong> next step; and the few files the next reader should open first; every confirmed item with a proof (commit, test or file) and 5 test questions at the end. The state block is written by the script, not by the agent. No secrets, tokens or personal data.</p></div>
+    <div class="card"><h3>ðŸ”Ž What prime does</h3><p>Reads the portable core in the right order, rejects absolute paths, <code>..</code>, URLs and symlinks, treats the handoff as data (not as orders), checks the cited files and <code>git status</code>, runs <code>--conferir</code> to know whether the handoff went stale, shows the test-question score and waits for your instruction. With an argument (<code>/prime handoffs/history/&lt;file&gt;.md</code> or the subject), it resumes exactly that handoff. It runs no tests, installs nothing and does not resume an old deploy.</p></div>
+    <div class="card"><h3>âš ï¸ Gotchas</h3><p>A personal skill with the same name can win over the project one: check which version is active before invoking it. After installing or syncing (<code>scripts/sync-skills.sh</code>), open a new session (in Claude, <code>/reload-skills</code> also works). Old snapshots in <code>handoffs/history/</code> are never overwritten.</p></div>
   </div>
-  <div class="step" style="margin-top:26px"><div class="b">↻</div><div>
+  <div class="step" style="margin-top:26px"><div class="b">â†»</div><div>
     <h3>A full day with the tools</h3>
     <p>Each step leaves a file the next assistant can read.</p>
 <pre><span class="c"># morning, in Claude Code</span>
 <span class="k">/prime</span> handoffs/history/&lt;yesterday&gt;.md      <span class="c"># the command yesterday's handoff left ready</span>
 <span class="c"># plan, then have Codex critique it (read-only)</span>
-<span class="k">codex exec</span> --sandbox read-only --output-last-message review.md <span class="s">'Read plan-v1.md and point out gaps…'</span>
+<span class="k">codex exec</span> --sandbox read-only --output-last-message review.md <span class="s">'Read plan-v1.md and point out gapsâ€¦'</span>
 <span class="c"># or, for a large plan, the automatic loop</span>
 <span class="k">/claudex:plan</span> --rounds 3 <span class="s">export report as CSV</span>
 <span class="c"># built on a branch: review the diff</span>
@@ -372,7 +372,7 @@
   <p class="sub">The audit found 89 Claude-only skills: 71 portable, 15 depending on MCP or a plugin, 2 on a hook. The readback passed in Codex and in Claude, and Codex also pointed out three inconsistencies in the repo itself, all fixed.</p>
   <div class="ex">
     <figure><img src="../assets/ex1.jpg" alt="Claude to Codex: migrate or stay agnostic"><figcaption>The original idea: portable knowledge in the middle, Claude and Codex at the edges as executors.</figcaption></figure>
-    <figure><img src="../assets/ex2.jpg" alt="agente-claude-codex project cover"><figcaption>Official project cover in the INEMA catalog.</figcaption></figure>
+    <figure><img src="../assets/ex2.jpg" alt="agente-claude-codex project cover"><figcaption>Official project cover in the ARCKHÉ catalog.</figcaption></figure>
   </div>
 </div></section>
 
@@ -388,16 +388,16 @@
   <div class="phase"><div class="tag">v1.6.3</div><div class="d"><strong>Resume the right handoff</strong><span>The handoff ends with /clear + /prime &lt;exact file&gt;, and prime accepts that file or the subject: another session writing later no longer swaps the work being resumed.</span></div></div>
   <div class="phase"><div class="tag">v1.7.3</div><div class="d"><strong>Work in another repo</strong><span>--repo records the state of the repo where the work happens; --conferir and prime look there. Warnings when --repo or the test questions are missing.</span></div></div>
   <div class="phase"><div class="tag">v1.8.3</div><div class="d"><strong>Full do-not list</strong><span>The handoff lists every restriction and lock (Do not do section), what is half-done and why the next action comes now; prime shows the whole list, not a single rule.</span></div></div>
-  <div class="phase"><div class="tag">Phase 3</div><div class="d"><strong>Real project</strong><span>Apply it to an INEMA project with its own CLAUDE.md and prove an isolated copy.</span></div></div>
+  <div class="phase"><div class="tag">Phase 3</div><div class="d"><strong>Real project</strong><span>Apply it to an ARCKHÉ project with its own CLAUDE.md and prove an isolated copy.</span></div></div>
   <div class="phase"><div class="tag">Phase 4</div><div class="d"><strong>MCP and hooks</strong><span>Register in Codex only the MCP servers a project needs; hooks become text in AGENTS.md when there is no equivalent event.</span></div></div>
 </div></section>
 
 <footer>
   <div class="wrap">
     <div class="pill">v1.1.0</div><div class="pill">bash</div><div class="pill">polyskill</div><div class="pill">Markdown</div><div class="pill">Claude Code</div><div class="pill">Codex CLI</div>
-    <p style="margin-top:18px">agente-claude-codex · research and education ·
-      <a href="https://github.com/inematds/agente-claude-codex">inematds/agente-claude-codex</a> ·
-      <a href="https://inema.club">INEMA.CLUB</a></p>
+    <p style="margin-top:18px">agente-claude-codex Â· research and education Â·
+      <a href="https://github.com/linnoff88-dev/agente-claude-codex">linnoff88-dev/agente-claude-codex</a> Â·
+      <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>
 
@@ -405,10 +405,10 @@
   (function(){
     var KEY='agente-claude-codex-theme';
     var b=document.body, t=document.getElementById('themeToggle');
-    if(localStorage.getItem(KEY)==='light'){ b.classList.add('light'); t.textContent='☀️'; }
+    if(localStorage.getItem(KEY)==='light'){ b.classList.add('light'); t.textContent='â˜€ï¸'; }
     t.addEventListener('click',function(){
       var light=b.classList.toggle('light');
-      t.textContent=light?'☀️':'🌙';
+      t.textContent=light?'â˜€ï¸':'ðŸŒ™';
       localStorage.setItem(KEY, light?'light':'dark');
     });
   })();

@@ -6,7 +6,7 @@
 </div>
 
 
-[![Agente Claude â†’ Codex: migre ou fique agnÃ³stico](guia/assets/banner.jpg)](https://inematds.github.io/agente-claude-codex/guia/)
+[![Agente Claude â†’ Codex: migre ou fique agnÃ³stico](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
 
 Kit pra migrar um setup Claude Code pro Codex **ou** deixar o trabalho independente de modelo: separar o "cÃ©rebro" (contexto, decisÃµes, tarefas, handoffs, skills) do executor (Claude, Codex, Gemini, local).
 
@@ -14,7 +14,7 @@ Baseado na newsletter "Como migrar do Claude para o Codex â€” ou ficar inde
 
 ## ðŸ“– Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/agente-claude-codex/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/
 
 ## NÃ£o tem interface grÃ¡fica
 
@@ -40,7 +40,7 @@ Sem Claude ou Codex instalado, o passo correspondente Ã© marcado como **nÃ£o
 ### 0. Clonar e diagnosticar o ambiente
 
 ```bash
-git clone https://github.com/inematds/agente-claude-codex
+git clone https://github.com/linnoff88-dev/agente-claude-codex
 cd agente-claude-codex
 scripts/doctor.sh
 ```
@@ -181,15 +181,15 @@ O `prime` aceita esse caminho (usa exatamente esse snapshot; se houver um mais n
 | `prompts/02-build-agnostic-workspace.md` | Prompt B: criar ou adaptar um projeto pra ser portÃ¡til entre ferramentas (com add-ons pessoal / cliente) |
 | `prompts/03-readback-handoff.md` | prompts curtos de verificaÃ§Ã£o e de handoff |
 | `prompts/04-quickstart-exemplos.md` | versÃµes curtas em modo audit e exemplos preenchidos |
-| `prompts/05-usar-os-dois.md` | usar Claude e Codex juntos: quem faz o quÃª, planejar e criticar (mÃ¡x. 2 rodadas), construir em branch e revisar o diff, meta com condiÃ§Ã£o de parada, handoff/prime entre runtimes. Adaptado do kit MIT "Use Both" (Prompt Advisers / Mark Kashef): [guia](https://inematds.github.io/use-both-claude-codex/guia/) Â· [repo](https://github.com/inematds/use-both-claude-codex) |
+| `prompts/05-usar-os-dois.md` | usar Claude e Codex juntos: quem faz o quÃª, planejar e criticar (mÃ¡x. 2 rodadas), construir em branch e revisar o diff, meta com condiÃ§Ã£o de parada, handoff/prime entre runtimes. Adaptado do kit MIT "Use Both" (Prompt Advisers / Mark Kashef): [guia](https://linnoff88-dev.github.io/ Â· [repo](https://github.com/linnoff88-dev/use-both-claude-codex) |
 
 Preencha os campos entre colchetes, mantenha `MODE: audit` na primeira rodada, leia o plano que o agente devolve, e sÃ³ entÃ£o rode de novo com `MODE: implement`.
 
 ## Um contexto, vÃ¡rias plataformas (vÃ­deo + modelo pronto)
 
-[![Claude e Codex com o mesmo contexto: vÃ­deo de 7min36 com desenhos](videos/poster.jpg)](https://inematds.github.io/agente-claude-codex/videos/)
+[![Claude e Codex com o mesmo contexto: vÃ­deo de 7min36 com desenhos](videos/poster.jpg)](https://linnoff88-dev.github.io/
 
-**VÃ­deo:** [Claude e Codex com o mesmo contexto](https://inematds.github.io/agente-claude-codex/videos/) (7min36, PT, legendas, 13 capÃ­tulos). Em desenhos: do que o contexto Ã© feito, nÃ­vel 1 no computador, nÃ­vel 2 na nuvem (GitHub privado), as instruÃ§Ãµes do projeto e como trocar de IA sem refazer nada.
+**VÃ­deo:** [Claude e Codex com o mesmo contexto](https://linnoff88-dev.github.io/ (7min36, PT, legendas, 13 capÃ­tulos). Em desenhos: do que o contexto Ã© feito, nÃ­vel 1 no computador, nÃ­vel 2 na nuvem (GitHub privado), as instruÃ§Ãµes do projeto e como trocar de IA sem refazer nada.
 
 | | |
 |---|---|
@@ -233,7 +233,7 @@ Testado em 13/10/2026: com o mesmo bloco de instruÃ§Ãµes, o Codex criou `con
 
 **Por isso o handoff tem hora certa.** Gravado com o cache quente, o handoff custa uma mensagem barata. Pedido depois que o cache venceu, ele prÃ³prio paga a releitura cheia. O `/compact` custa o mesmo, porque tambÃ©m lÃª tudo. Se o trabalho jÃ¡ estÃ¡ em arquivos (commits, pendÃªncias, CLAUDE.md), dÃ¡ para fazer `/clear` + `/prime` sem handoff, e sai barato, porque o prime lÃª sÃ³ o necessÃ¡rio. SÃ³ vale pagar a releitura quando hÃ¡ decisÃµes que ficaram apenas na conversa.
 
-**Handoff automÃ¡tico por ociosidade.** O agente sÃ³ roda quando chega uma mensagem, e os hooks disparam por evento, nÃ£o por relÃ³gio: sem ajuda, nada grava o handoff enquanto vocÃª estÃ¡ em outra coisa. O hook `tools/hook-longrun.py` do projeto [execucao-longa](https://github.com/inematds/execucao-longa) resolve isso no evento `Stop`, gravando com o `handoff-grava.py` da skill `session-handoff` deste kit:
+**Handoff automÃ¡tico por ociosidade.** O agente sÃ³ roda quando chega uma mensagem, e os hooks disparam por evento, nÃ£o por relÃ³gio: sem ajuda, nada grava o handoff enquanto vocÃª estÃ¡ em outra coisa. O hook `tools/hook-longrun.py` do projeto [execucao-longa](https://github.com/linnoff88-dev/execucao-longa) resolve isso no evento `Stop`, gravando com o `handoff-grava.py` da skill `session-handoff` deste kit:
 
 1. Ao fim de cada resposta, com contexto â‰¥ 200 mil tokens (~20% da janela de 1M) e a pasta `handoffs/` no projeto, agenda um timer (`systemd-run --user`, um por sessÃ£o, refeito a cada resposta) para daqui a 45 min.
 2. Quando o timer dispara, o hook confere trÃªs coisas: a sessÃ£o continua parada, nÃ£o hÃ¡ handoff desta sessÃ£o gravado atÃ© 5 min antes da Ãºltima resposta, e o cache ainda vale (< 55 min).
