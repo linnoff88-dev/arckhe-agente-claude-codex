@@ -2,7 +2,7 @@
 # drift-report.sh — relatório semanal de drift: skills canônicas (4 destinos), skills espelhadas (dsh/v3)
 # e instruções globais (CLAUDE.md vs AGENTS.md). Grava relatorios/drift-<data>.md e sai 1 se houver DRIFT.
 # Uso: scripts/drift-report.sh            # roda e grava
-#      scripts/drift-report.sh --cron     # imprime a linha de crontab sugerida (não instala nada)
+#      scripts/drift-report.sh --cron     # imprime a linha de crontab sugerida (nêo instala nada)
 set -uo pipefail
 HERE="$(cd "$(dirname "$0")/.." && pwd)"; cd "$HERE"
 if [ "${1:-}" = "--cron" ]; then echo "0 8 * * 1 cd $HERE && scripts/drift-report.sh >/dev/null 2>&1   # segunda 08:00; ver relatorios/drift-*.md"; exit 0; fi

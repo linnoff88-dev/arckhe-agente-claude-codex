@@ -2,5 +2,5 @@
 - Objetivo:
 - Dono:
 - Critério de pronto (verificável):
-- Próxima ação concreta:
+- Próxima açêo concreta:
 - Bloqueios:

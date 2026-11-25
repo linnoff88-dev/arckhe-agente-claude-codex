@@ -1,6 +1,6 @@
 # Quick-start (modo audit) e exemplos preenchidos (fonte: docs/mega-prompts.pdf, p.9, 11-12)
 
-## Migração — quick start
+## Migraçêo — quick start
 
 ```text
 Audit my existing Claude setup in [PROJECT_ROOT] for migration to [TARGET].

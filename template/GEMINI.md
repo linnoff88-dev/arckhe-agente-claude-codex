@@ -1,4 +1,4 @@
 @AGENTS.md
 
 # Específico do Gemini CLI
-- (só o que não é portátil)
+- (só o que nêo é portátil)

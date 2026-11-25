@@ -2,7 +2,7 @@
 # sync-skills.sh — uma fonte canônica de skill (formato polyskill) → N executores, com checagem de drift.
 # Destinos: claude (~/.claude/skills), codex (~/.agents/skills — é onde o Codex lê skills de usuário),
 #           dsh (~/projetos/dsh-skills, montado no container do dsh-sandbox), v3 (~/projetos/openpcbotv3/skills).
-# dsh e v3 aceitam o mesmo SKILL.md do Claude, então recebem a saída dist/claude.
+# dsh e v3 aceitam o mesmo SKILL.md do Claude, entêo recebem a saída dist/claude.
 # Uso:
 #   scripts/sync-skills.sh import <skill> [<skill>...]      # ~/.claude/skills/<skill> → skills/<skill>/ (canônico)
 #   scripts/sync-skills.sh build                             # skills/*/ → skills/*/dist/{claude,codex}
@@ -10,9 +10,9 @@
 #        (default: --claude --codex; SEM --apply só mostra a prévia CREATE/UNCHANGED/CONFLICT/SYMLINK/SKIP)
 #        --apply   grava, e só se TODOS os destinos passarem na checagem (nada parcial)
 #        --replace permite trocar skill existente diferente (faz backup antes); sem ele, CONFLICT = recusa
-#   scripts/sync-skills.sh drift [<skill>]                   # [ok] / [DRIFT] / [não instalada] por destino
+#   scripts/sync-skills.sh drift [<skill>]                   # [ok] / [DRIFT] / [nêo instalada] por destino
 #   scripts/sync-skills.sh targets                           # mostra os caminhos de cada destino e se existem
-# Requer: polyskill (npm i -g polyskill). Backups vão para <destino>/../*-backup/ (nunca dentro de skills/).
+# Requer: polyskill (npm i -g polyskill). Backups vêo para <destino>/../*-backup/ (nunca dentro de skills/).
 # Variáveis para teste/isolamento: HOME, DSH_SKILLS_DIR, V3_SKILLS_DIR, SKILLS_SRC_DIR (default: skills/ do repo).
 set -euo pipefail
 cd "$(dirname "$0")/.."
@@ -34,7 +34,7 @@ src_of() { # $1=destino $2=skill → pasta em dist/
 }
 backup_dir() { case "$1" in claude) echo "$HOME/.claude/skills-backup" ;; codex) echo "$HOME/.agents/skills-backup" ;; dsh) echo "$DSH_DIR/../dsh-skills-backup" ;; v3) echo "$V3_DIR/../skills-backup" ;; esac; }
 
-has_symlink() { # $1=caminho → 0 se ele mesmo, a pasta-mãe ou algo dentro dele for symlink
+has_symlink() { # $1=caminho → 0 se ele mesmo, a pasta-mêe ou algo dentro dele for symlink
   [ -L "$1" ] || [ -L "$(dirname "$1")" ] && return 0
   [ -d "$1" ] && [ -n "$(find "$1" -type l -print -quit 2>/dev/null)" ] && return 0
   return 1
@@ -50,14 +50,14 @@ plan_state() { # $1=origem (dist) $2=destino → CREATE | UNCHANGED | CONFLICT |
 cmd="${1:-}"; shift || true
 case "$cmd" in
   import)
-    command -v polyskill >/dev/null || { echo "polyskill não instalado: npm i -g polyskill"; exit 1; }
+    command -v polyskill >/dev/null || { echo "polyskill nêo instalado: npm i -g polyskill"; exit 1; }
     for s in "$@"; do
       src="$HOME/.claude/skills/$s"
-      [ -d "$src" ] || { echo "skip $s: não existe em ~/.claude/skills"; continue; }
+      [ -d "$src" ] || { echo "skip $s: nêo existe em ~/.claude/skills"; continue; }
       ( cd skills && polyskill import "$src" --from claude >/dev/null ) && echo "importada: skills/$s"
     done ;;
   build)
-    command -v polyskill >/dev/null || { echo "polyskill não instalado: npm i -g polyskill"; exit 1; }
+    command -v polyskill >/dev/null || { echo "polyskill nêo instalado: npm i -g polyskill"; exit 1; }
     for d in skills/*/; do ( cd "$d" && polyskill build ${FORCE:+--force} >/dev/null ) && echo "build: $d"; done ;;
   install)
     s="${1:?skill}"; shift || true
@@ -67,7 +67,7 @@ case "$cmd" in
       --apply) apply=1 ;; --replace) replace=1 ;;
       --all) tg+=(--claude --codex --dsh --v3) ;;
       --claude|--codex|--dsh|--v3) tg+=("$a") ;;
-      *) echo "opção desconhecida: $a"; exit 2 ;;
+      *) echo "opçêo desconhecida: $a"; exit 2 ;;
     esac; done
     [ ${#tg[@]} -eq 0 ] && tg=(--claude --codex)
     # 1) prévia + checagem de TODOS os destinos antes de qualquer escrita
@@ -108,7 +108,7 @@ case "$cmd" in
       for rt in claude codex dsh v3; do
         out="$(src_of "$rt" "$s")"; tgt="$(dest_of "$rt" "$s")"
         [ -d "$out" ] || { echo "[sem build]      $s → $rt"; continue; }
-        [ -d "$tgt" ] || { echo "[não instalada]  $s → $rt"; continue; }
+        [ -d "$tgt" ] || { echo "[nêo instalada]  $s → $rt"; continue; }
         if diff -rq "$out" "$tgt" >/dev/null; then echo "[ok]             $s → $rt"; else echo "[DRIFT]          $s → $rt"; rc=1; fi
       done
     done; exit $rc ;;
@@ -116,9 +116,9 @@ case "$cmd" in
     # Para skills cuja fonte canônica mora em OUTRO repo (ex.: formato-curso-* em formato-curso-inema, ligadas por
     # symlink em ~/.claude/skills): espelha ~/.claude/skills/<s> (dereferenciado) em dsh/v3, e o drift compara com a fonte.
     s="${1:?skill}"; shift || true; tg=("$@"); [ ${#tg[@]} -eq 0 ] && tg=(--dsh)
-    src="$(readlink -f "$HOME/.claude/skills/$s")"; [ -d "$src" ] || { echo "fonte não existe: ~/.claude/skills/$s"; exit 1; }
+    src="$(readlink -f "$HOME/.claude/skills/$s")"; [ -d "$src" ] || { echo "fonte nêo existe: ~/.claude/skills/$s"; exit 1; }
     for t in "${tg[@]}"; do rt="${t#--}"; case "$rt" in dsh|v3) ;; *) echo "mirror só aceita --dsh/--v3"; exit 2;; esac
-      dest="$(dest_of "$rt" "$s")"; [ -d "$(dirname "$dest")" ] || { echo "[skip] destino $rt não existe"; continue; }
+      dest="$(dest_of "$rt" "$s")"; [ -d "$(dirname "$dest")" ] || { echo "[skip] destino $rt nêo existe"; continue; }
       if [ -e "$dest" ] && diff -rq "$src" "$dest" >/dev/null; then echo "[ok] $s → $rt já igual à fonte"; continue; fi
       if [ -e "$dest" ]; then b="$(backup_dir "$rt")"; mkdir -p "$b"; cp -a "$dest" "$b/$s.bak-$(date +%s)"; rm -rf "$dest"; fi
       cp -a "$src/." "$dest/" 2>/dev/null || { mkdir -p "$dest"; cp -a "$src/." "$dest/"; }; echo "espelhada: $dest (fonte: $src)"

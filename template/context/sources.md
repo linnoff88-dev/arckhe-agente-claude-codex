@@ -1,3 +1,3 @@
 # Fontes
-| ID | Fonte (caminho/URL) | Tipo (local / export datado / conexão viva) | Data | Escopo | Regra de refresh |
+| ID | Fonte (caminho/URL) | Tipo (local / export datado / conexêo viva) | Data | Escopo | Regra de refresh |
 |---|---|---|---|---|---|

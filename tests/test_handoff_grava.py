@@ -116,7 +116,7 @@ def test_commit_so_dos_arquivos_do_handoff(tmp_path):
     raiz = repo(tmp_path)
     (raiz / "alheio.txt").write_text("staged por outra pessoa")
     git(raiz, "add", "alheio.txt")
-    (raiz / "sujo.txt").write_text("não rastreado")
+    (raiz / "sujo.txt").write_text("nêo rastreado")
     r = rodar(raiz, "--assunto", "rea-es")
     assert "commit" in r.stdout and "sem push" in r.stdout
     arquivos = git(raiz, "show", "--name-only", "--format=", "HEAD").split()
@@ -128,14 +128,14 @@ def test_commit_so_dos_arquivos_do_handoff(tmp_path):
 
 def test_fora_de_repo_nao_commita(tmp_path):
     r = rodar(tmp_path, "--assunto", "a")
-    assert "não é repositório git" in r.stdout
+    assert "nêo é repositório git" in r.stdout
 
 
 def test_indice_sobrevive_a_latest_sobrescrito_pela_skill_antiga(tmp_path):
     rodar(tmp_path, "--assunto", "a", "--sem-commit")
     rodar(tmp_path, "--assunto", "b", "--sem-commit")
     snap = sorted((tmp_path / "handoffs/history").glob("*-b.md"))[0]
-    (tmp_path / "handoffs/latest.md").write_text(snap.read_text())  # sessão antiga copia o dela
+    (tmp_path / "handoffs/latest.md").write_text(snap.read_text())  # sessêo antiga copia o dela
     rodar(tmp_path, "--assunto", "c", "--sem-commit")
     assert set(indice(tmp_path)) == {"a", "b", "c"}
     assert not list((tmp_path / "handoffs/history").glob("*-anterior.md"))
@@ -210,7 +210,7 @@ def test_conferir_acusa_commit_novo_em_arquivo_nao_citado(tmp_path):
 
 def test_trabalho_sujo_commitado_depois_nao_e_divergencia(tmp_path):
     raiz = repo(tmp_path)
-    (raiz / "wip.py").write_text("meio\n")          # sujo (não rastreado) ao gravar
+    (raiz / "wip.py").write_text("meio\n")          # sujo (nêo rastreado) ao gravar
     r = rodar(raiz, "--assunto", "a")
     git(raiz, "add", "wip.py"); git(raiz, "commit", "-qm", "wip")  # mesmo conteúdo, agora commitado
     c = conferir(raiz, snap_de(r))
@@ -274,7 +274,7 @@ def test_imprime_comando_de_retomada_com_o_snapshot_exato(tmp_path):
     snap = re.search(r"snapshot: (handoffs/history/\S+)", r.stdout)[1]
     linhas = r.stdout.splitlines()
     assert linhas[-2:] == ["  /clear", f"  /prime {snap}"]
-    # outra sessão grava depois no mesmo projeto: o comando desta continua apontando o seu
+    # outra sessêo grava depois no mesmo projeto: o comando desta continua apontando o seu
     r2 = rodar(tmp_path, "--assunto", "outro", "--sem-commit")
     assert f"/prime {snap}" not in r2.stdout
 
@@ -325,17 +325,17 @@ def test_avisa_repo_citado_sem_opcao(tmp_path):
 
 def test_avisa_handoff_sem_perguntas_teste(tmp_path):
     r = rodar(tmp_path, "--assunto", "x", "--sem-commit")
-    assert "aviso: handoff sem a seção Perguntas-teste" in r.stdout
+    assert "aviso: handoff sem a seçêo Perguntas-teste" in r.stdout
     r2 = rodar(tmp_path, "--assunto", "y", "--sem-commit", corpo=CORPO + "\n## Perguntas-teste\n1. a → b — fonte: `x`\n")
     assert "aviso: handoff sem" not in r2.stdout
 
 
 def test_avisa_handoff_sem_nao_fazer(tmp_path):
     r = rodar(tmp_path, "--assunto", "x", "--sem-commit")
-    assert "aviso: falta a seção Não fazer" in r.stdout
+    assert "aviso: falta a seçêo Nêo fazer" in r.stdout
     r2 = rodar(tmp_path, "--assunto", "y", "--sem-commit",
-               corpo=CORPO + "\n## Não fazer (restrições e travas)\n- não publicar — fonte: `x`\n")
-    assert "Não fazer" not in r2.stdout
+               corpo=CORPO + "\n## Nêo fazer (restrições e travas)\n- nêo publicar — fonte: `x`\n")
+    assert "Nêo fazer" not in r2.stdout
 
 
 def test_repo_com_mais_de_200_sujos_fica_igual_e_acusa_mudanca(tmp_path):
@@ -472,7 +472,7 @@ def test_recuperar_fechados_pelo_git_log(tmp_path):
     assert "1 fechado(s) recuperado(s)" in r.stdout
     assert "`velho`" in _fechados(raiz) and "Trabalho antigo" in _fechados(raiz)
     r2 = rodar(raiz, "--recuperar-fechados", "--sem-commit")
-    assert "0 fechado(s) recuperado(s)" in r2.stdout  # não duplica
+    assert "0 fechado(s) recuperado(s)" in r2.stdout  # nêo duplica
 
 
 def test_arrumar_move_parados_e_recupera_fechados_sem_snapshot_novo(tmp_path):

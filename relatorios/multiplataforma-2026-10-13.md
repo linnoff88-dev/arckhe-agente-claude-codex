@@ -7,4 +7,4 @@ Projeto novo criado com `scripts/init-core.sh` numa pasta de teste; `context/ove
 3. **Claude** (`claude -p`), tarefa "leia context/voz.md (criado por outra IA), acrescente a 4ª linha sobre emojis e siga ESCREVER" → leu as 3 linhas do Codex, conferiu com o overview, commit `c404c67` + push.
 4. `git log` do origin: `608998c init` → `27b5b47` (Codex) → `c404c67` (Claude). Arquivo final com 4 linhas.
 
-Não testado aqui: conectores GitHub do Claude.ai e do ChatGPT (dependem da conta); o bloco é o mesmo, o teste de ida e volta fica no `plataformas/README.md`.
+Nêo testado aqui: conectores GitHub do Claude.ai e do ChatGPT (dependem da conta); o bloco é o mesmo, o teste de ida e volta fica no `plataformas/README.md`.

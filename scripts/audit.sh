@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # audit.sh — inventário SOMENTE LEITURA do setup Claude Code x Codex desta máquina.
-# Gera uma matriz origem → destino (reutilizável / adaptador / nativo / não resolvido) em Markdown.
-# Não altera nada em ~/.claude nem ~/.codex. Nunca imprime valores de chaves.
+# Gera uma matriz origem → destino (reutilizável / adaptador / nativo / nêo resolvido) em Markdown.
+# Nêo altera nada em ~/.claude nem ~/.codex. Nunca imprime valores de chaves.
 set -euo pipefail
 
 OUT="${1:-relatorios/auditoria-$(date +%Y-%m-%d).md}"
@@ -20,9 +20,9 @@ echo "## 1. Versões e raízes"
 echo
 echo "| Item | Valor |"
 echo "|---|---|"
-echo "| claude | $(claude --version 2>/dev/null | head -1 || echo 'não instalado') |"
-echo "| codex | $(codex --version 2>/dev/null | head -1 || echo 'não instalado') |"
-echo "| polyskill | $(polyskill --version 2>/dev/null | tail -1 || echo 'não instalado') |"
+echo "| claude | $(claude --version 2>/dev/null | head -1 || echo 'nêo instalado') |"
+echo "| codex | $(codex --version 2>/dev/null | head -1 || echo 'nêo instalado') |"
+echo "| polyskill | $(polyskill --version 2>/dev/null | tail -1 || echo 'nêo instalado') |"
 echo "| ~/.claude/skills | $(count "$CL/skills") skills |"
 echo "| ~/.claude/commands | $(count "$CL/commands") comandos |"
 echo "| ~/.claude/agents | $(count "$CL/agents") subagentes |"
@@ -32,7 +32,7 @@ echo "| ~/.agents/skills | $(count "$AG/skills") skills |"
 echo "| ~/projetos/dsh-skills (dsh-sandbox) | $(count "$HOME/projetos/dsh-skills") skills (cópias) |"
 echo "| ~/projetos/openpcbotv3/skills | $(count "$HOME/projetos/openpcbotv3/skills") skills próprias |"
 echo "| skills canônicas no kit (skills/) | $(count "$(dirname "$0")/../skills") |"
-echo "| Codex import nativo (CLI) | $(codex --help 2>/dev/null | grep -qi '^ *import' && echo 'sim' || echo 'não existe no CLI — só no app') |"
+echo "| Codex import nativo (CLI) | $(codex --help 2>/dev/null | grep -qi '^ *import' && echo 'sim' || echo 'nêo existe no CLI — só no app') |"
 echo
 echo "## 2. Skills: gap Claude → Codex"
 echo
@@ -41,16 +41,16 @@ comm -12 <(listdir "$CL/skills") <(listdir "$CX/skills") > /tmp/_both.txt || tru
 echo "- Já nos dois: $(wc -l < /tmp/_both.txt)"
 echo "- Só no Claude: $(wc -l < /tmp/_gap.txt)"
 echo
-echo "### 2.1 Classificação automática das que faltam no Codex"
+echo "### 2.1 Classificaçêo automática das que faltam no Codex"
 echo
 echo "Heurística: skill que cita ferramenta MCP (\`mcp__\`), \`AskUserQuestion\`, \`Agent(\`, hooks ou plugins do Claude é marcada como *adaptador* ou *nativo*; o resto é *reutilizável* (Markdown puro)."
 echo
-echo "| Skill | Classificação | Motivo |"
+echo "| Skill | Classificaçêo | Motivo |"
 echo "|---|---|---|"
 while read -r s; do
   [ -z "$s" ] && continue
   f="$CL/skills/$s/SKILL.md"
-  if [ ! -f "$f" ]; then echo "| $s | não resolvido | sem SKILL.md |"; continue; fi
+  if [ ! -f "$f" ]; then echo "| $s | nêo resolvido | sem SKILL.md |"; continue; fi
   if grep -qE 'mcp__|claude-in-chrome|magnific|heygen-mcp' "$f"; then echo "| $s | adaptador | depende de MCP/conector do Claude |";
   elif grep -qE 'AskUserQuestion|subagent_type|Agent\(|superpowers:|claude-mem' "$f"; then echo "| $s | adaptador | usa ferramenta/plugin exclusivo do Claude Code |";
   elif grep -qE 'hooks?\.(json|mjs|sh)|SessionStart|PreToolUse' "$f"; then echo "| $s | nativo | depende de hook |";
@@ -59,7 +59,7 @@ done < /tmp/_gap.txt
 echo
 echo "### 2.2 Terceiro e quarto executores"
 echo
-echo "| Destino | Skills | Só lá (não canônicas) |"
+echo "| Destino | Skills | Só lá (nêo canônicas) |"
 echo "|---|---|---|"
 for pair in "dsh:$HOME/projetos/dsh-skills" "v3:$HOME/projetos/openpcbotv3/skills"; do n=${pair%%:*}; d=${pair#*:}
   [ -d "$d" ] || { echo "| $n | ausente | — |"; continue; }
@@ -69,7 +69,7 @@ done
 echo
 echo "## 3. Comandos, subagentes, hooks, plugins"
 echo
-echo "| Ativo Claude | Qtd | Destino Codex | Classificação |"
+echo "| Ativo Claude | Qtd | Destino Codex | Classificaçêo |"
 echo "|---|---|---|---|"
 echo "| slash commands (~/.claude/commands) | $(count "$CL/commands") | skills | reutilizável (vazio hoje) |"
 echo "| subagentes (~/.claude/agents) | $(count "$CL/agents") | sem equivalente 1:1 | nativo — virar skill de 'papel' ou prompt |"
@@ -77,7 +77,7 @@ echo "| hooks (settings.json) | $(python3 -c "import json;print(sum(len(v) for v
 echo "| plugins (enabledPlugins) | $(python3 -c "import json;print(len(json.load(open('$CL/settings.json')).get('enabledPlugins',{})))" 2>/dev/null || echo '?') | codex plugin | nativo |"
 echo "| runbooks (~/.claude/runbooks) | $(count "$CL/runbooks") | context/ do projeto | reutilizável |"
 echo "| CLAUDE.md global | 1 | AGENTS.md (+ resíduo Claude) | adaptador — ver scripts/adapt-instructions.sh |"
-echo "| memória (~/.claude/projects/*/memory) | $(find "$CL/projects" -maxdepth 2 -type d -name memory 2>/dev/null | wc -l) projetos | context/ + handoffs/ | promoção manual, nunca cópia em massa |"
+echo "| memória (~/.claude/projects/*/memory) | $(find "$CL/projects" -maxdepth 2 -type d -name memory 2>/dev/null | wc -l) projetos | context/ + handoffs/ | promoçêo manual, nunca cópia em massa |"
 echo
 echo "## 4. Hooks do Codex hoje"
 echo
@@ -87,15 +87,15 @@ echo '```'
 echo
 echo "## 5. MCP (só nomes, sem valores)"
 echo
-echo "- Claude (~/.claude.json global): $(python3 -c "import json;print(', '.join(json.load(open('$HOME/.claude.json')).get('mcpServers',{}).keys()) or 'nenhum global')" 2>/dev/null || echo 'não lido')"
+echo "- Claude (~/.claude.json global): $(python3 -c "import json;print(', '.join(json.load(open('$HOME/.claude.json')).get('mcpServers',{}).keys()) or 'nenhum global')" 2>/dev/null || echo 'nêo lido')"
 echo "- Codex (config.toml [mcp_servers]): $(grep -oE '^\[mcp_servers\.[^]]+\]' "$CX/config.toml" 2>/dev/null | sed 's/\[mcp_servers\.//;s/\]//' | tr '\n' ' ' || true)$(grep -q '^\[mcp_servers' "$CX/config.toml" 2>/dev/null || echo 'nenhum')"
 echo
-echo "## 6. Não rodado / limitações"
+echo "## 6. Nêo rodado / limitações"
 echo
 echo "- Nenhum teste de comportamento foi executado por este script. Use \`scripts/readback-test.sh\` para evidência real."
-echo "- Classificação de skills é heurística por grep; revisar antes de migrar."
+echo "- Classificaçêo de skills é heurística por grep; revisar antes de migrar."
 } > "$OUT"
 
 echo "Relatório: $OUT"
 SEC=$(sed -n '/### 2.1/,/^## 3/p' "$OUT")
-for c in reutilizável adaptador nativo "não resolvido"; do printf "  %-14s %s\n" "$c:" "$(grep -cE "\| $c \|" <<<"$SEC")"; done
+for c in reutilizável adaptador nativo "nêo resolvido"; do printf "  %-14s %s\n" "$c:" "$(grep -cE "\| $c \|" <<<"$SEC")"; done

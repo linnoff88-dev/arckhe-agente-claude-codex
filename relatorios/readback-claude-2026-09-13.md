@@ -1,4 +1,4 @@
-﻿Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+?Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
 Read-only report on the project files. Nothing was edited.
 
 **What the files establish**
@@ -12,7 +12,7 @@ Read-only report on the project files. Nothing was edited.
 4. **Next concrete action.** Two files describe it at different granularity. The task file says the owner first picks the pilot project and confirms private or public publication, then the agent runs the skill import. The handoff gives the exact command sequence: import session-handoff, build, install to Codex, then drift.
 
 5. **Conflicts, stale facts, missing access.**
-   - The handoff says the Claude readback result would be annotated when available, but the Claude report file is empty. It contains only a stdin warning from the harness. The Claude readback therefore counts as not run under the project's own rule, even though `context/current-state.md` says it is "em execuÃ§Ã£o".
+   - The handoff says the Claude readback result would be annotated when available, but the Claude report file is empty. It contains only a stdin warning from the harness. The Claude readback therefore counts as not run under the project's own rule, even though `context/current-state.md` says it is "em execuçêo".
    - The working tree has six modified files and an untracked handoffs folder, all uncommitted. The handoff's "estado aceito" says "repo criado, commit inicial", which does not reflect these later edits.
    - There is no git remote configured, so the open question about publishing to linnoff88-dev/agente-claude-codex is unresolved and a push is currently impossible. The local git email is already the correct linnoff88-dev address.
    - Branch is master, while the environment lists main as the main branch. The files do not mention this.

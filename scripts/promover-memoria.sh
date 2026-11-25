@@ -29,7 +29,7 @@ if hdr in s: s=s.replace(hdr, hdr+'\n'+block,1)
 else: s+='\n'+hdr+'\n'+block+'\n'
 open(ov,'w').write(s)
 rest=[(k,t) for k,t in items if k not in keep]
-open(prop,'w').write('# Propostas de memória (pendentes de aprovação)\n\n'+''.join(f'{k}. {t.strip()}\n\n' for k,t in rest))
+open(prop,'w').write('# Propostas de memória (pendentes de aprovaçêo)\n\n'+''.join(f'{k}. {t.strip()}\n\n' for k,t in rest))
 print(f'{len(chosen)} fato(s) promovido(s) para {ov}; {len(rest)} pendente(s).')
 EOF
   exit $?
@@ -40,7 +40,7 @@ files=$(ls "$MEM"/*.md 2>/dev/null | grep -v MEMORY.md); cnt=$(echo "$files" | g
 echo "memórias em $MEM: $cnt arquivo(s)"
 [ "$cnt" = 0 ] && exit 0
 [ $LIST = 1 ] && { for f in $files; do echo "- $(basename "$f"): $(grep -m1 '^description:' "$f" | cut -c14-120)"; done; exit 0; }
-PROMPT="Abaixo estão arquivos de memória de um agente sobre o projeto $(basename "$P"). Extraia até $N FATOS verificáveis e duráveis (não preferências, não hipóteses, não tarefas), cada um em UMA linha, no formato:
+PROMPT="Abaixo estêo arquivos de memória de um agente sobre o projeto $(basename "$P"). Extraia até $N FATOS verificáveis e duráveis (nêo preferências, nêo hipóteses, nêo tarefas), cada um em UMA linha, no formato:
 <k>. <fato> — fonte: <nome do arquivo de memória>; observado em: <data do arquivo ou 'sem data'>; verificar em: <arquivo/comando do projeto que confirma>
 Ignore fatos que já apareçam em context/overview.md. Responda só com a lista numerada.
 
@@ -55,6 +55,6 @@ case "$RT" in
   codex)  out=$(cd "$P" && codex exec --skip-git-repo-check "$PROMPT" 2>/dev/null | grep -vE '^(hook:|tokens used|[0-9,]+)$') ;;
   *) echo "runtime inválido"; exit 2 ;;
 esac
-[ -n "$out" ] || { echo "runtime $RT não respondeu — não rodado"; exit 1; }
-{ echo "# Propostas de memória (pendentes de aprovação)"; echo; echo "Geradas por $RT em $(date +%F) a partir de $cnt memórias. Aprovar: scripts/promover-memoria.sh $P --aprovar <k>"; echo; echo "$out" | grep -E '^\s*[0-9]+\.' ; } > "$PROP"
+[ -n "$out" ] || { echo "runtime $RT nêo respondeu — nêo rodado"; exit 1; }
+{ echo "# Propostas de memória (pendentes de aprovaçêo)"; echo; echo "Geradas por $RT em $(date +%F) a partir de $cnt memórias. Aprovar: scripts/promover-memoria.sh $P --aprovar <k>"; echo; echo "$out" | grep -E '^\s*[0-9]+\.' ; } > "$PROP"
 echo "proposta gravada em $PROP:"; grep -E '^\s*[0-9]+\.' "$PROP" | cut -c1-160

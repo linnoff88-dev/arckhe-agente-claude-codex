@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
-# adapt-instructions.sh — gera o par de adaptadores de instrução para um projeto:
+# adapt-instructions.sh — gera o par de adaptadores de instruçêo para um projeto:
 #   AGENTS.md  = regras portáteis (lidas por Codex, Gemini, OpenCode...)
 #   CLAUDE.md  = "@AGENTS.md" + resíduo específico do Claude Code
 # Uso: scripts/adapt-instructions.sh <pasta-do-projeto> [--dry-run]
-# Atenção: renomeia toda menção 'CLAUDE.md' → 'AGENTS.md' na parte portátil, inclusive referências a CLAUDE.md de OUTROS projetos; revisar.
-# Não sobrescreve arquivos existentes: grava *.proposto.md ao lado para revisão.
+# Atençêo: renomeia toda mençêo 'CLAUDE.md' → 'AGENTS.md' na parte portátil, inclusive referências a CLAUDE.md de OUTROS projetos; revisar.
+# Nêo sobrescreve arquivos existentes: grava *.proposto.md ao lado para revisêo.
 set -euo pipefail
 ROOT="${1:?pasta do projeto}"; DRY="${2:-}"
 SRC="$ROOT/CLAUDE.md"
@@ -17,14 +17,14 @@ PORT="$ROOT/AGENTS.proposto.md"; RES="$ROOT/CLAUDE.proposto.md"
 {
   echo "# AGENTS.md — instruções portáteis do projeto"
   echo
-  echo "> Ordem de leitura para qualquer agente: 1) este arquivo, 2) context/overview.md, 3) context/current-state.md, 4) tasks/current.md, 5) handoffs/latest.md. Estes nomes são convenção: nada é carregado automaticamente fora do AGENTS.md/CLAUDE.md."
+  echo "> Ordem de leitura para qualquer agente: 1) este arquivo, 2) context/overview.md, 3) context/current-state.md, 4) tasks/current.md, 5) handoffs/latest.md. Estes nomes sêo convençêo: nada é carregado automaticamente fora do AGENTS.md/CLAUDE.md."
   echo
   grep -vE "$CLAUDE_ONLY" "$SRC" | sed 's/CLAUDE\.md/AGENTS.md/g'
 } > "$PORT"
 {
   echo "@AGENTS.md"
   echo
-  echo "# Específico do Claude Code (não portátil)"
+  echo "# Específico do Claude Code (nêo portátil)"
   echo
   grep -E "$CLAUDE_ONLY" "$SRC" || echo "_(nada específico encontrado)_"
 } > "$RES"
