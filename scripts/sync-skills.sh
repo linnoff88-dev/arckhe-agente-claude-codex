@@ -113,7 +113,7 @@ case "$cmd" in
       done
     done; exit $rc ;;
   mirror)
-    # Para skills cuja fonte canônica mora em OUTRO repo (ex.: formato-curso-* em formato-curso-inema, ligadas por
+    # Para skills cuja fonte canônica mora em OUTRO repo (ex.: formato-curso-* em formato-curso-ARCKHÉ, ligadas por
     # symlink em ~/.claude/skills): espelha ~/.claude/skills/<s> (dereferenciado) em dsh/v3, e o drift compara com a fonte.
     s="${1:?skill}"; shift || true; tg=("$@"); [ ${#tg[@]} -eq 0 ] && tg=(--dsh)
     src="$(readlink -f "$HOME/.claude/skills/$s")"; [ -d "$src" ] || { echo "fonte nêo existe: ~/.claude/skills/$s"; exit 1; }
