@@ -1,6 +1,6 @@
 # agente-claude-codex
 
-[![Agente Claude → Codex: migre ou fique agnóstico](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-agente-claude-codex/guia/)
+[![Agente Claude → Codex: migre ou fique agnóstico](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-agente-claude-codex/guia/index.html)
 
 Kit pra migrar um setup Claude Code pro Codex **ou** deixar o trabalho independente de modelo: separar o "cérebro" (contexto, decisões, tarefas, handoffs, skills) do executor (Claude, Codex, Gemini, local).
 
@@ -175,7 +175,7 @@ O `prime` aceita esse caminho (usa exatamente esse snapshot; se houver um mais n
 | `prompts/02-build-agnostic-workspace.md` | Prompt B: criar ou adaptar um projeto pra ser portátil entre ferramentas (com add-ons pessoal / cliente) |
 | `prompts/03-readback-handoff.md` | prompts curtos de verificação e de handoff |
 | `prompts/04-quickstart-exemplos.md` | versões curtas em modo audit e exemplos preenchidos |
-| `prompts/05-usar-os-dois.md` | usar Claude e Codex juntos: quem faz o quê, planejar e criticar (máx. 2 rodadas), construir em branch e revisar o diff, meta com condição de parada, handoff/prime entre runtimes. Adaptado do kit MIT "Use Both" (Prompt Advisers / Mark Kashef): [guia](https://linnoff88-dev.github.io/arckhe-agente-claude-codex/guia/) · [repo](https://github.com/linnoff88-dev/use-both-claude-codex) |
+| `prompts/05-usar-os-dois.md` | usar Claude e Codex juntos: quem faz o quê, planejar e criticar (máx. 2 rodadas), construir em branch e revisar o diff, meta com condição de parada, handoff/prime entre runtimes. Adaptado do kit MIT "Use Both" (Prompt Advisers / Mark Kashef): [guia](https://linnoff88-dev.github.io/arckhe-agente-claude-codex/guia/index.html) · [repo](https://github.com/linnoff88-dev/use-both-claude-codex) |
 
 Preencha os campos entre colchetes, mantenha `MODE: audit` na primeira rodada, leia o plano que o agente devolve, e só então rode de novo com `MODE: implement`.
 
