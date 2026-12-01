@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>agente-claude-codex â€” Move from Claude to Codex or stay model-agnostic</title>
@@ -10,13 +11,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -45,7 +46,7 @@
   nav .links a.sec{color:var(--mut)} nav .links a.sec:hover{color:var(--txt)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:1240px){nav .links a.sec{display:none}}
   nav a,nav .brand,nav .clubpro{white-space:nowrap} nav .links a.sec2{display:none}
@@ -77,7 +78,7 @@
   pre{background:#0a0a0e;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow:auto;font-size:.86rem;line-height:1.6;color:#d6d6e0}
   pre .c{color:#6f6f7c} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
   .step{display:grid;grid-template-columns:46px 1fr;gap:16px;margin-bottom:26px}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step>div,.grid>.card{min-width:0}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
@@ -94,7 +95,7 @@
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px}
   .lang{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:.78rem;font-family:Sora;font-weight:600}
-  .lang a{padding:.35em .6em;color:var(--mut)} .lang a.on{background:var(--amb);color:#1a1206}
+  .lang a{padding:.35em .6em;color:var(--mut)} .lang a.on{background:var(--amb);color:#0a0a14}
   .tbl{width:100%;border-collapse:collapse;font-size:.9rem;margin:6px 0 26px}
   .tbl th,.tbl td{border-bottom:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
   .tbl th{font-family:Sora;color:var(--amb);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase}
@@ -126,7 +127,7 @@
     <a class="sec sec2" href="#roadmap">Roadmap</a>
     <span class="lang"><a href="../" hreflang="pt-BR">PT</a><a class="on" href="./" hreflang="en">EN</a><a href="../es/" hreflang="es">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">ðŸŒ™</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/agente-claude-codex" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-agente-claude-codex" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -139,10 +140,10 @@
       <p class="lead">Audit kit, adapters and portable core to take your Claude Code setup to Codex, or to keep context, decisions, tasks and skills working with any model.</p>
       <div class="cta">
         <a class="btn" href="#guia">Start the guide</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/agente-claude-codex" target="_blank" rel="noopener">View on GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-agente-claude-codex" target="_blank" rel="noopener">View on GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/banner.jpg" alt="Claude â†’ Codex agent: migrate or stay agnostic"></figure>
+    <figure><img src="../../capa/capa.png" alt="Claude â†’ Codex agent: migrate or stay agnostic"></figure>
   </div>
 </header>
 
@@ -200,7 +201,7 @@
   <div class="step"><div class="b">0</div><div>
     <h3>Clone and check the environment</h3>
     <p>Answers "is my environment ready?": git, python3, node, Claude Code, Codex CLI, sandbox, MCP, polyskill. Each item comes out as ok, warning or missing, with the command to fix it.</p>
-<pre><span class="k">git</span> clone <span class="s">https://github.com/linnoff88-dev/agente-claude-codex</span>
+<pre><span class="k">git</span> clone <span class="s">https://github.com/linnoff88-dev/arckhe-agente-claude-codex</span>
 <span class="k">cd</span> agente-claude-codex
 <span class="k">scripts/doctor.sh</span>  <span class="c"># [ok] / [aviso] / [FALTA]</span></pre>
   </div></div>
@@ -283,14 +284,14 @@
 <span class="c"># read-only review by the other runtime (through the subscription, never a paid API)</span>
 <span class="k">codex</span> exec --sandbox read-only <span class="s">"Review plans/task-v1.md against tasks/current.md ..."</span>
 <span class="k">claude</span> -p <span class="s">"Review the diff from git diff main...HEAD against the brief ..."</span></pre>
-  <p class="credit">Adapted from the "Use Both: Claude + Codex Workflow Kit" by Prompt Advisers / Mark Kashef, MIT license. <a href="https://linnoff88-dev.github.io/ guide</a> Â· <a href="https://github.com/linnoff88-dev/use-both-claude-codex">repository</a>.</p>
+  <p class="credit">Adapted from the "Use Both: Claude + Codex Workflow Kit" by Prompt Advisers / Mark Kashef, MIT license. <a href="https://linnoff88-dev.github.io/arckhe-agente-claude-codex/ guide</a> Â· <a href="https://github.com/linnoff88-dev/use-both-claude-codex">repository</a>.</p>
 </div></section>
 
 <section id="modelo"><div class="wrap">
   <span class="chip">One context, many platforms</span>
   <h2>Your AI changes. Your context stays.</h2>
   <p class="sub">Your business context lives in a private GitHub repo that you own. Claude, ChatGPT, Codex and Gemini only get access, the same instructions and a test. Switched AI? Nothing to redo. The video explains the whole idea with drawings; the ready-made template is in <code>template/</code>.</p>
-  <figure class="vid"><video controls preload="none" playsinline poster="../../videos/poster.jpg"><source src="https://github.com/linnoff88-dev/agente-claude-codex/releases/download/video-v1.0.0/contexto-portatil-pt-16x9.mp4" type="video/mp4"><track default kind="subtitles" src="../../videos/pt.vtt" srclang="pt" label="Português"></video>
+  <figure class="vid"><video controls preload="none" playsinline poster="../../videos/poster.jpg"><source src="https://github.com/linnoff88-dev/arckhe-agente-claude-codex/releases/download/video-v1.0.0/contexto-portatil-pt-16x9.mp4" type="video/mp4"><track default kind="subtitles" src="../../videos/pt.vtt" srclang="pt" label="Português"></video>
   <figcaption>Claude and Codex with the same context Â· 7min36 Â· in Portuguese, with Portuguese subtitles Â· <a href="../../videos/">open the player with chapters</a></figcaption></figure>
   <h3 class="h3s">The idea in 8 drawings</h3>
   <div class="grid g2 ilus">
@@ -396,7 +397,7 @@
   <div class="wrap">
     <div class="pill">v1.1.0</div><div class="pill">bash</div><div class="pill">polyskill</div><div class="pill">Markdown</div><div class="pill">Claude Code</div><div class="pill">Codex CLI</div>
     <p style="margin-top:18px">agente-claude-codex Â· research and education Â·
-      <a href="https://github.com/linnoff88-dev/agente-claude-codex">linnoff88-dev/agente-claude-codex</a> Â·
+      <a href="https://github.com/linnoff88-dev/arckhe-agente-claude-codex">linnoff88-dev/agente-claude-codex</a> Â·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>

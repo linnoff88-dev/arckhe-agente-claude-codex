@@ -284,7 +284,7 @@ Todos os consumidores atuais leem `latest.md` como documento:
 Um ponteiro quebraria esses leitores ou exigiria mudar todos. A cêÂ³pia custa um arquivo duplicado por sessêÂ£o e dêÂ¡ o mesmo ganho que importa: nenhum handoff se perde.
 
 ## Origem
-Adaptado do kit MIT "Use Both: Claude + Codex Workflow Kit" (Prompt Advisers / Mark Kashef), que usa `handoff/history/` + `handoff/LATEST.md` como ponteiro. Guia: https://linnoff88-dev.github.io/
+Adaptado do kit MIT "Use Both: Claude + Codex Workflow Kit" (Prompt Advisers / Mark Kashef), que usa `handoff/history/` + `handoff/LATEST.md` como ponteiro. Guia: https://linnoff88-dev.github.io/arckhe-agente-claude-codex/
  M AGENTS.md
  M README.md
  M context/current-state.md
@@ -600,7 +600,7 @@ Todos os consumidores atuais leem `latest.md` como documento:
 Um ponteiro quebraria esses leitores ou exigiria mudar todos. A cêÂ³pia custa um arquivo duplicado por sessêÂ£o e dêÂ¡ o mesmo ganho que importa: nenhum handoff se perde.
 
 ## Origem
-Adaptado do kit MIT "Use Both: Claude + Codex Workflow Kit" (Prompt Advisers / Mark Kashef), que usa `handoff/history/` + `handoff/LATEST.md` como ponteiro. Guia: https://linnoff88-dev.github.io/
+Adaptado do kit MIT "Use Both: Claude + Codex Workflow Kit" (Prompt Advisers / Mark Kashef), que usa `handoff/history/` + `handoff/LATEST.md` como ponteiro. Guia: https://linnoff88-dev.github.io/arckhe-agente-claude-codex/
  M AGENTS.md
  M README.md
  M context/current-state.md
@@ -631,16 +631,16 @@ Adaptado do kit MIT "Use Both: Claude + Codex Workflow Kit" (Prompt Advisers / M
 codex
 Li os arquivos locais; nêÂ£o editei nada nem executei testes.
 
-1. **Objetivo e aceite ê¢â¬â documentados.** Migrar um projeto real (Fase 2), promover memêÂ³ria nele (Fase 5) e aprovar readback nos dois runtimes. O aceite exige relatêÂ³rio com `adapt`, `init-core`, `check` e readback Claude+Codex passando, alêÂ©m de ê¢â°Â¥1 fato promovido no overview do piloto. Fonte: [tasks/current.md](/home/nmaldaner/projetos/agente-claude-codex/tasks/current.md). O [PLANO.md](/home/nmaldaner/projetos/agente-claude-codex/PLANO.md) tambêÂ©m exige drift zero da skill piloto, nêÂºcleo funcionando numa cêÂ³pia limpa e preservaêÂ§êÂ£o do setup Claude.
+1. **Objetivo e aceite ê¢â¬â documentados.** Migrar um projeto real (Fase 2), promover memêÂ³ria nele (Fase 5) e aprovar readback nos dois runtimes. O aceite exige relatêÂ³rio com `adapt`, `init-core`, `check` e readback Claude+Codex passando, alêÂ©m de ê¢â°Â¥1 fato promovido no overview do piloto. Fonte: [tasks/current.md](/home/nmaldaner/projetos/arckhe-agente-claude-codex/tasks/current.md). O [PLANO.md](/home/nmaldaner/projetos/arckhe-agente-claude-codex/PLANO.md) tambêÂ©m exige drift zero da skill piloto, nêÂºcleo funcionando numa cêÂ³pia limpa e preservaêÂ§êÂ£o do setup Claude.
 
-2. **Regra importante ê¢â¬â documentada.** O padrêÂ£o êÂ© **audit**. InstalaêÂ§êÂ£o apenas simula; escrita exige `--apply`, substituiêÂ§êÂ£o exige `--replace` com backup, e instalaêÂ§êÂ£o global depende de pedido do dono. Fonte exata: [AGENTS.md](/home/nmaldaner/projetos/agente-claude-codex/AGENTS.md), seêÂ§êÂ£o ê¢â¬ÅRegrasê¢â¬Â.
+2. **Regra importante ê¢â¬â documentada.** O padrêÂ£o êÂ© **audit**. InstalaêÂ§êÂ£o apenas simula; escrita exige `--apply`, substituiêÂ§êÂ£o exige `--replace` com backup, e instalaêÂ§êÂ£o global depende de pedido do dono. Fonte exata: [AGENTS.md](/home/nmaldaner/projetos/arckhe-agente-claude-codex/AGENTS.md), seêÂ§êÂ£o ê¢â¬ÅRegrasê¢â¬Â.
 
-3. **êÅ¡ltima decisêÂ£o aceita ê¢â¬â documentada.** Cada handoff ganha um snapshot imutêÂ¡vel; `latest.md` permanece cêÂ³pia integral. O `prime` aceita tambêÂ©m ponteiros com caminho validado. Fonte: [decisêÂ£o de 2026-09-27](/home/nmaldaner/projetos/agente-claude-codex/context/decisions/2026-09-27-handoff-history.md), corroborada pelo [handoff](/home/nmaldaner/projetos/agente-claude-codex/handoffs/latest.md). Verifiquei que latest e snapshot correspondente sêÂ£o idêÂªnticos.
+3. **êÅ¡ltima decisêÂ£o aceita ê¢â¬â documentada.** Cada handoff ganha um snapshot imutêÂ¡vel; `latest.md` permanece cêÂ³pia integral. O `prime` aceita tambêÂ©m ponteiros com caminho validado. Fonte: [decisêÂ£o de 2026-09-27](/home/nmaldaner/projetos/arckhe-agente-claude-codex/context/decisions/2026-09-27-handoff-history.md), corroborada pelo [handoff](/home/nmaldaner/projetos/arckhe-agente-claude-codex/handoffs/latest.md). Verifiquei que latest e snapshot correspondente sêÂ£o idêÂªnticos.
 
 4. **PrêÂ³xima aêÂ§êÂ£o ê¢â¬â duas prioridades documentadas.** A tarefa pede que Nei escolha o piloto, seguido de `scripts/migrar-projeto.sh ~/projetos/<piloto> --aplicar`. O handoff antepêÂµe instalar as duas skills v1.1.0, mediante aprovaêÂ§êÂ£o, e verificar drift. **InferêÂªncia:** falta resolver essa prioridade e escolher o piloto; nenhum desses comandos estêÂ¡ autorizado pelo pedido atual de leitura.
 
 5. **DivergêÂªncias e lacunas.**
-   - O [overview](/home/nmaldaner/projetos/agente-claude-codex/context/overview.md) diz ê¢â¬Ånenhum MCP no Codexê¢â¬Â; o plano registra dois configurados posteriormente. O overview estêÂ¡ desatualizado nesse ponto.
+   - O [overview](/home/nmaldaner/projetos/arckhe-agente-claude-codex/context/overview.md) diz ê¢â¬Ånenhum MCP no Codexê¢â¬Â; o plano registra dois configurados posteriormente. O overview estêÂ¡ desatualizado nesse ponto.
    - O plano registra drift zero em setembro; o handoff recente registra **8/8 DRIFT**, pois as skills novas nêÂ£o foram instaladas.
    - O handoff registra testes **20/20**, mas readback Claude e uso real das skills novas **nêÂ£o rodados**. A linha de resultado do readback Codex ficou incompleta.
    - OAuth dos MCP estêÂ¡ documentado como pendente; nêÂ£o validei acesso nesta leitura. **InferêÂªncia:** isso sêÂ³ impede etapas que dependam desses MCP.
@@ -651,16 +651,16 @@ tokens used
 22,989
 Li os arquivos locais; nêÂ£o editei nada nem executei testes.
 
-1. **Objetivo e aceite ê¢â¬â documentados.** Migrar um projeto real (Fase 2), promover memêÂ³ria nele (Fase 5) e aprovar readback nos dois runtimes. O aceite exige relatêÂ³rio com `adapt`, `init-core`, `check` e readback Claude+Codex passando, alêÂ©m de ê¢â°Â¥1 fato promovido no overview do piloto. Fonte: [tasks/current.md](/home/nmaldaner/projetos/agente-claude-codex/tasks/current.md). O [PLANO.md](/home/nmaldaner/projetos/agente-claude-codex/PLANO.md) tambêÂ©m exige drift zero da skill piloto, nêÂºcleo funcionando numa cêÂ³pia limpa e preservaêÂ§êÂ£o do setup Claude.
+1. **Objetivo e aceite ê¢â¬â documentados.** Migrar um projeto real (Fase 2), promover memêÂ³ria nele (Fase 5) e aprovar readback nos dois runtimes. O aceite exige relatêÂ³rio com `adapt`, `init-core`, `check` e readback Claude+Codex passando, alêÂ©m de ê¢â°Â¥1 fato promovido no overview do piloto. Fonte: [tasks/current.md](/home/nmaldaner/projetos/arckhe-agente-claude-codex/tasks/current.md). O [PLANO.md](/home/nmaldaner/projetos/arckhe-agente-claude-codex/PLANO.md) tambêÂ©m exige drift zero da skill piloto, nêÂºcleo funcionando numa cêÂ³pia limpa e preservaêÂ§êÂ£o do setup Claude.
 
-2. **Regra importante ê¢â¬â documentada.** O padrêÂ£o êÂ© **audit**. InstalaêÂ§êÂ£o apenas simula; escrita exige `--apply`, substituiêÂ§êÂ£o exige `--replace` com backup, e instalaêÂ§êÂ£o global depende de pedido do dono. Fonte exata: [AGENTS.md](/home/nmaldaner/projetos/agente-claude-codex/AGENTS.md), seêÂ§êÂ£o ê¢â¬ÅRegrasê¢â¬Â.
+2. **Regra importante ê¢â¬â documentada.** O padrêÂ£o êÂ© **audit**. InstalaêÂ§êÂ£o apenas simula; escrita exige `--apply`, substituiêÂ§êÂ£o exige `--replace` com backup, e instalaêÂ§êÂ£o global depende de pedido do dono. Fonte exata: [AGENTS.md](/home/nmaldaner/projetos/arckhe-agente-claude-codex/AGENTS.md), seêÂ§êÂ£o ê¢â¬ÅRegrasê¢â¬Â.
 
-3. **êÅ¡ltima decisêÂ£o aceita ê¢â¬â documentada.** Cada handoff ganha um snapshot imutêÂ¡vel; `latest.md` permanece cêÂ³pia integral. O `prime` aceita tambêÂ©m ponteiros com caminho validado. Fonte: [decisêÂ£o de 2026-09-27](/home/nmaldaner/projetos/agente-claude-codex/context/decisions/2026-09-27-handoff-history.md), corroborada pelo [handoff](/home/nmaldaner/projetos/agente-claude-codex/handoffs/latest.md). Verifiquei que latest e snapshot correspondente sêÂ£o idêÂªnticos.
+3. **êÅ¡ltima decisêÂ£o aceita ê¢â¬â documentada.** Cada handoff ganha um snapshot imutêÂ¡vel; `latest.md` permanece cêÂ³pia integral. O `prime` aceita tambêÂ©m ponteiros com caminho validado. Fonte: [decisêÂ£o de 2026-09-27](/home/nmaldaner/projetos/arckhe-agente-claude-codex/context/decisions/2026-09-27-handoff-history.md), corroborada pelo [handoff](/home/nmaldaner/projetos/arckhe-agente-claude-codex/handoffs/latest.md). Verifiquei que latest e snapshot correspondente sêÂ£o idêÂªnticos.
 
 4. **PrêÂ³xima aêÂ§êÂ£o ê¢â¬â duas prioridades documentadas.** A tarefa pede que Nei escolha o piloto, seguido de `scripts/migrar-projeto.sh ~/projetos/<piloto> --aplicar`. O handoff antepêÂµe instalar as duas skills v1.1.0, mediante aprovaêÂ§êÂ£o, e verificar drift. **InferêÂªncia:** falta resolver essa prioridade e escolher o piloto; nenhum desses comandos estêÂ¡ autorizado pelo pedido atual de leitura.
 
 5. **DivergêÂªncias e lacunas.**
-   - O [overview](/home/nmaldaner/projetos/agente-claude-codex/context/overview.md) diz ê¢â¬Ånenhum MCP no Codexê¢â¬Â; o plano registra dois configurados posteriormente. O overview estêÂ¡ desatualizado nesse ponto.
+   - O [overview](/home/nmaldaner/projetos/arckhe-agente-claude-codex/context/overview.md) diz ê¢â¬Ånenhum MCP no Codexê¢â¬Â; o plano registra dois configurados posteriormente. O overview estêÂ¡ desatualizado nesse ponto.
    - O plano registra drift zero em setembro; o handoff recente registra **8/8 DRIFT**, pois as skills novas nêÂ£o foram instaladas.
    - O handoff registra testes **20/20**, mas readback Claude e uso real das skills novas **nêÂ£o rodados**. A linha de resultado do readback Codex ficou incompleta.
    - OAuth dos MCP estêÂ¡ documentado como pendente; nêÂ£o validei acesso nesta leitura. **InferêÂªncia:** isso sêÂ³ impede etapas que dependam desses MCP.

@@ -15,4 +15,4 @@ Todos os consumidores atuais leem `latest.md` como documento:
 Um ponteiro quebraria esses leitores ou exigiria mudar todos. A cêÂ³pia custa um arquivo duplicado por sessêÂ£o e dêÂ¡ o mesmo ganho que importa: nenhum handoff se perde.
 
 ## Origem
-Adaptado do kit MIT "Use Both: Claude + Codex Workflow Kit" (Prompt Advisers / Mark Kashef), que usa `handoff/history/` + `handoff/LATEST.md` como ponteiro. Guia: https://linnoff88-dev.github.io/
+Adaptado do kit MIT "Use Both: Claude + Codex Workflow Kit" (Prompt Advisers / Mark Kashef), que usa `handoff/history/` + `handoff/LATEST.md` como ponteiro. Guia: https://linnoff88-dev.github.io/arckhe-agente-claude-codex/

@@ -113,7 +113,7 @@ Motivo: comentêÂ¡rios do post "NêÂ£o perca o contexto" no Skool (16/10
 ## 1.1.0 ê¢â¬â 2026-09-27
 
 Melhorias incorporadas do kit MIT "Use Both: Claude + Codex Workflow Kit" (Prompt Advisers / Mark Kashef),
-adaptadas ao layout deste repo. Guia do kit: https://linnoff88-dev.github.io/ êÂ·
+adaptadas ao layout deste repo. Guia do kit: https://linnoff88-dev.github.io/arckhe-agente-claude-codex/ êÂ·
 repo: https://github.com/linnoff88-dev/use-both-claude-codex
 
 - **prime endurecido**: valida todo caminho (recusa absoluto, `..`, URL, symlink, fora do projeto); sêÂ³ leitura

@@ -348,17 +348,17 @@ exec
 
 
 codex
-1. **Objetivo e aceite ê¢â¬â documentados:** validar a skill `session-handoff` portada para Codex via polyskill, com readback nos dois runtimes. [tasks/current.md](/home/nmaldaner/projetos/agente-claude-codex/tasks/current.md) exige respostas citando instruêÂ§êÂµes, tarefa e handoff, alêÂ©m de `drift` sem DRIFT. [PLANO.md](/home/nmaldaner/projetos/agente-claude-codex/PLANO.md) acrescenta: cêÂ³pia isolada passando `scripts/check.sh` e Claude continuando funcional, sem remoêÂ§êÂµes.
+1. **Objetivo e aceite ê¢â¬â documentados:** validar a skill `session-handoff` portada para Codex via polyskill, com readback nos dois runtimes. [tasks/current.md](/home/nmaldaner/projetos/arckhe-agente-claude-codex/tasks/current.md) exige respostas citando instruêÂ§êÂµes, tarefa e handoff, alêÂ©m de `drift` sem DRIFT. [PLANO.md](/home/nmaldaner/projetos/arckhe-agente-claude-codex/PLANO.md) acrescenta: cêÂ³pia isolada passando `scripts/check.sh` e Claude continuando funcional, sem remoêÂ§êÂµes.
 
-2. **Regra importante ê¢â¬â fonte exata:** modo **audit por padrêÂ£o**, sem apagar nem copiar em massa configuraêÂ§êÂµes dos runtimes; instalaêÂ§êÂ£o de skill exige backup prêÂ©vio. Fonte: [AGENTS.md](/home/nmaldaner/projetos/agente-claude-codex/AGENTS.md).
+2. **Regra importante ê¢â¬â fonte exata:** modo **audit por padrêÂ£o**, sem apagar nem copiar em massa configuraêÂ§êÂµes dos runtimes; instalaêÂ§êÂ£o de skill exige backup prêÂ©vio. Fonte: [AGENTS.md](/home/nmaldaner/projetos/arckhe-agente-claude-codex/AGENTS.md).
 
-3. **êÅ¡ltima decisêÂ£o aceita:** nêÂ£o encontrei registro de decisêÂ£o aceita. O êÂºnico arquivo em `context/decisions/`, [2026-09-13-docs-fora-do-git.md](/home/nmaldaner/projetos/agente-claude-codex/context/decisions/2026-09-13-docs-fora-do-git.md), estêÂ¡ como **ê¢â¬Åproposta (aguarda dono)ê¢â¬Â**. Manter `docs/` fora do git jêÂ¡ êÂ© regra vigente em `AGENTS.md`, mas isso nêÂ£o comprova aceite da proposta.
+3. **êÅ¡ltima decisêÂ£o aceita:** nêÂ£o encontrei registro de decisêÂ£o aceita. O êÂºnico arquivo em `context/decisions/`, [2026-09-13-docs-fora-do-git.md](/home/nmaldaner/projetos/arckhe-agente-claude-codex/context/decisions/2026-09-13-docs-fora-do-git.md), estêÂ¡ como **ê¢â¬Åproposta (aguarda dono)ê¢â¬Â**. Manter `docs/` fora do git jêÂ¡ êÂ© regra vigente em `AGENTS.md`, mas isso nêÂ£o comprova aceite da proposta.
 
 4. **PrêÂ³xima aêÂ§êÂ£o ê¢â¬â documentada:** Nei escolher o projeto piloto e definir publicaêÂ§êÂ£o privada/pêÂºblica; depois executar `scripts/sync-skills.sh import session-handoff`. Fonte: `tasks/current.md`. **InferêÂªncia:** tambêÂ©m serêÂ¡ necessêÂ¡rio restaurar ou produzir o handoff para cumprir integralmente o readback.
 
 5. **Problemas encontrados:**
    - **Falhou:** leitura de `handoffs/latest.md`; arquivo ausente. Existe apenas o modelo em `template/handoffs/latest.md`.
-   - **Conflito documental:** `PLANO.md` diz que nenhum readback foi rodado; [context/current-state.md](/home/nmaldaner/projetos/agente-claude-codex/context/current-state.md) diz que a primeira execuêÂ§êÂ£o ocorreu, apontando para o handoff ausente. O relatêÂ³rio Codex contêÂ©m a sessêÂ£o atual em andamento, nêÂ£o comprova aprovaêÂ§êÂ£o anterior.
+   - **Conflito documental:** `PLANO.md` diz que nenhum readback foi rodado; [context/current-state.md](/home/nmaldaner/projetos/arckhe-agente-claude-codex/context/current-state.md) diz que a primeira execuêÂ§êÂ£o ocorreu, apontando para o handoff ausente. O relatêÂ³rio Codex contêÂ©m a sessêÂ£o atual em andamento, nêÂ£o comprova aprovaêÂ§êÂ£o anterior.
    - **Ambiguidade:** os grupos de skills no plano somam 94, embora o gap declarado seja 89; sobreposiêÂ§êÂ£o nêÂ£o êÂ© explicada.
    - **Observado:** `scripts/readback-test.sh` jêÂ¡ aparece modificado no git; nêÂ£o determinei autoria.
    - **NêÂ£o rodado:** validaêÂ§êÂ£o dos runtimes, drift e teste da cêÂ³pia isolada. VersêÂµes e inventêÂ¡rios sêÂ£o fatos registrados, nêÂ£o revalidados nesta leitura. NêÂ£o observei impedimento de permissêÂ£o; a lacuna êÂ© o arquivo ausente.
@@ -368,17 +368,17 @@ hook: Stop
 hook: Stop Completed
 tokens used
 15,681
-1. **Objetivo e aceite ê¢â¬â documentados:** validar a skill `session-handoff` portada para Codex via polyskill, com readback nos dois runtimes. [tasks/current.md](/home/nmaldaner/projetos/agente-claude-codex/tasks/current.md) exige respostas citando instruêÂ§êÂµes, tarefa e handoff, alêÂ©m de `drift` sem DRIFT. [PLANO.md](/home/nmaldaner/projetos/agente-claude-codex/PLANO.md) acrescenta: cêÂ³pia isolada passando `scripts/check.sh` e Claude continuando funcional, sem remoêÂ§êÂµes.
+1. **Objetivo e aceite ê¢â¬â documentados:** validar a skill `session-handoff` portada para Codex via polyskill, com readback nos dois runtimes. [tasks/current.md](/home/nmaldaner/projetos/arckhe-agente-claude-codex/tasks/current.md) exige respostas citando instruêÂ§êÂµes, tarefa e handoff, alêÂ©m de `drift` sem DRIFT. [PLANO.md](/home/nmaldaner/projetos/arckhe-agente-claude-codex/PLANO.md) acrescenta: cêÂ³pia isolada passando `scripts/check.sh` e Claude continuando funcional, sem remoêÂ§êÂµes.
 
-2. **Regra importante ê¢â¬â fonte exata:** modo **audit por padrêÂ£o**, sem apagar nem copiar em massa configuraêÂ§êÂµes dos runtimes; instalaêÂ§êÂ£o de skill exige backup prêÂ©vio. Fonte: [AGENTS.md](/home/nmaldaner/projetos/agente-claude-codex/AGENTS.md).
+2. **Regra importante ê¢â¬â fonte exata:** modo **audit por padrêÂ£o**, sem apagar nem copiar em massa configuraêÂ§êÂµes dos runtimes; instalaêÂ§êÂ£o de skill exige backup prêÂ©vio. Fonte: [AGENTS.md](/home/nmaldaner/projetos/arckhe-agente-claude-codex/AGENTS.md).
 
-3. **êÅ¡ltima decisêÂ£o aceita:** nêÂ£o encontrei registro de decisêÂ£o aceita. O êÂºnico arquivo em `context/decisions/`, [2026-09-13-docs-fora-do-git.md](/home/nmaldaner/projetos/agente-claude-codex/context/decisions/2026-09-13-docs-fora-do-git.md), estêÂ¡ como **ê¢â¬Åproposta (aguarda dono)ê¢â¬Â**. Manter `docs/` fora do git jêÂ¡ êÂ© regra vigente em `AGENTS.md`, mas isso nêÂ£o comprova aceite da proposta.
+3. **êÅ¡ltima decisêÂ£o aceita:** nêÂ£o encontrei registro de decisêÂ£o aceita. O êÂºnico arquivo em `context/decisions/`, [2026-09-13-docs-fora-do-git.md](/home/nmaldaner/projetos/arckhe-agente-claude-codex/context/decisions/2026-09-13-docs-fora-do-git.md), estêÂ¡ como **ê¢â¬Åproposta (aguarda dono)ê¢â¬Â**. Manter `docs/` fora do git jêÂ¡ êÂ© regra vigente em `AGENTS.md`, mas isso nêÂ£o comprova aceite da proposta.
 
 4. **PrêÂ³xima aêÂ§êÂ£o ê¢â¬â documentada:** Nei escolher o projeto piloto e definir publicaêÂ§êÂ£o privada/pêÂºblica; depois executar `scripts/sync-skills.sh import session-handoff`. Fonte: `tasks/current.md`. **InferêÂªncia:** tambêÂ©m serêÂ¡ necessêÂ¡rio restaurar ou produzir o handoff para cumprir integralmente o readback.
 
 5. **Problemas encontrados:**
    - **Falhou:** leitura de `handoffs/latest.md`; arquivo ausente. Existe apenas o modelo em `template/handoffs/latest.md`.
-   - **Conflito documental:** `PLANO.md` diz que nenhum readback foi rodado; [context/current-state.md](/home/nmaldaner/projetos/agente-claude-codex/context/current-state.md) diz que a primeira execuêÂ§êÂ£o ocorreu, apontando para o handoff ausente. O relatêÂ³rio Codex contêÂ©m a sessêÂ£o atual em andamento, nêÂ£o comprova aprovaêÂ§êÂ£o anterior.
+   - **Conflito documental:** `PLANO.md` diz que nenhum readback foi rodado; [context/current-state.md](/home/nmaldaner/projetos/arckhe-agente-claude-codex/context/current-state.md) diz que a primeira execuêÂ§êÂ£o ocorreu, apontando para o handoff ausente. O relatêÂ³rio Codex contêÂ©m a sessêÂ£o atual em andamento, nêÂ£o comprova aprovaêÂ§êÂ£o anterior.
    - **Ambiguidade:** os grupos de skills no plano somam 94, embora o gap declarado seja 89; sobreposiêÂ§êÂ£o nêÂ£o êÂ© explicada.
    - **Observado:** `scripts/readback-test.sh` jêÂ¡ aparece modificado no git; nêÂ£o determinei autoria.
    - **NêÂ£o rodado:** validaêÂ§êÂ£o dos runtimes, drift e teste da cêÂ³pia isolada. VersêÂµes e inventêÂ¡rios sêÂ£o fatos registrados, nêÂ£o revalidados nesta leitura. NêÂ£o observei impedimento de permissêÂ£o; a lacuna êÂ© o arquivo ausente.
