@@ -43,7 +43,7 @@ HeurêÂ­stica: skill que cita ferramenta MCP (`mcp__`), `AskUserQuestion`, `
 | avatar-heygen-nei | adaptador | depende de MCP/conector do Claude |
 | beautiful-mermaid | reutilizêÂ¡vel | Markdown + scripts comuns |
 | brand-guidelines | reutilizêÂ¡vel | Markdown + scripts comuns |
-| capa-ARCKHê | reutilizêÂ¡vel | Markdown + scripts comuns |
+| capa-ARCKHÉ | reutilizêÂ¡vel | Markdown + scripts comuns |
 | clima | reutilizêÂ¡vel | Markdown + scripts comuns |
 | comfy | reutilizêÂ¡vel | Markdown + scripts comuns |
 | comfy-build | reutilizêÂ¡vel | Markdown + scripts comuns |
@@ -71,11 +71,11 @@ HeurêÂ­stica: skill que cita ferramenta MCP (`mcp__`), `AskUserQuestion`, `
 | heygen-video-nei | reutilizêÂ¡vel | Markdown + scripts comuns |
 | imagens-agnes | reutilizêÂ¡vel | Markdown + scripts comuns |
 | impeccable | reutilizêÂ¡vel | Markdown + scripts comuns |
-| ARCKHêref-folder | reutilizêÂ¡vel | Markdown + scripts comuns |
-| ARCKHêref-motioncomic | reutilizêÂ¡vel | Markdown + scripts comuns |
-| ARCKHêref-quadrinho | reutilizêÂ¡vel | Markdown + scripts comuns |
-| ARCKHêref-referencias | nêÂ£o resolvido | sem SKILL.md |
-| ARCKHêref-serie | reutilizêÂ¡vel | Markdown + scripts comuns |
+| ARCKHÉref-folder | reutilizêÂ¡vel | Markdown + scripts comuns |
+| ARCKHÉref-motioncomic | reutilizêÂ¡vel | Markdown + scripts comuns |
+| ARCKHÉref-quadrinho | reutilizêÂ¡vel | Markdown + scripts comuns |
+| ARCKHÉref-referencias | nêÂ£o resolvido | sem SKILL.md |
+| ARCKHÉref-serie | reutilizêÂ¡vel | Markdown + scripts comuns |
 | kling-3-0 | reutilizêÂ¡vel | Markdown + scripts comuns |
 | maestro-roteador | reutilizêÂ¡vel | Markdown + scripts comuns |
 | making-of-simulacao | reutilizêÂ¡vel | Markdown + scripts comuns |
@@ -97,11 +97,11 @@ HeurêÂ­stica: skill que cita ferramenta MCP (`mcp__`), `AskUserQuestion`, `
 | printing-press-retro | adaptador | usa ferramenta/plugin exclusivo do Claude Code |
 | printing-press-score | adaptador | usa ferramenta/plugin exclusivo do Claude Code |
 | property-360 | reutilizêÂ¡vel | Markdown + scripts comuns |
-| reel-edita-ARCKHê | reutilizêÂ¡vel | Markdown + scripts comuns |
+| reel-edita-ARCKHÉ | reutilizêÂ¡vel | Markdown + scripts comuns |
 | reel-edita-linnoff88-dev | reutilizêÂ¡vel | Markdown + scripts comuns |
 | remotion | reutilizêÂ¡vel | Markdown + scripts comuns |
 | remotion-best-practices | reutilizêÂ¡vel | Markdown + scripts comuns |
-| roteirista-ARCKHê | reutilizêÂ¡vel | Markdown + scripts comuns |
+| roteirista-ARCKHÉ | reutilizêÂ¡vel | Markdown + scripts comuns |
 | roteiro | reutilizêÂ¡vel | Markdown + scripts comuns |
 | scroll-film-studio | reutilizêÂ¡vel | Markdown + scripts comuns |
 | seedance-loop-prompt | reutilizêÂ¡vel | Markdown + scripts comuns |
@@ -117,7 +117,7 @@ HeurêÂ­stica: skill que cita ferramenta MCP (`mcp__`), `AskUserQuestion`, `
 | video-plan-editor | reutilizêÂ¡vel | Markdown + scripts comuns |
 | videoprodutor | reutilizêÂ¡vel | Markdown + scripts comuns |
 | videos-agnes | reutilizêÂ¡vel | Markdown + scripts comuns |
-| videos-cursos-ARCKHê | reutilizêÂ¡vel | Markdown + scripts comuns |
+| videos-cursos-ARCKHÉ | reutilizêÂ¡vel | Markdown + scripts comuns |
 | web-artifacts-builder | reutilizêÂ¡vel | Markdown + scripts comuns |
 | website-intelligence | adaptador | depende de MCP/conector do Claude |
 
@@ -125,8 +125,8 @@ HeurêÂ­stica: skill que cita ferramenta MCP (`mcp__`), `AskUserQuestion`, `
 
 | Destino | Skills | SêÂ³ lêÂ¡ (nêÂ£o canêÂ´nicas) |
 |---|---|---|
-| dsh | 3 | capa-ARCKHê formato-curso-v2 formato-curso-v5  |
-| v3 | 16 | agnes-video analisevideo daily file-intel gmail google-calendar ARCKHêvox kling mkivideos musica skool-classroom skool-transcribe slack tldr vault-setup  |
+| dsh | 3 | capa-ARCKHÉ formato-curso-v2 formato-curso-v5  |
+| v3 | 16 | agnes-video analisevideo daily file-intel gmail google-calendar ARCKHÉvox kling mkivideos musica skool-classroom skool-transcribe slack tldr vault-setup  |
 
 ## 3. Comandos, subagentes, hooks, plugins
 

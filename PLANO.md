@@ -33,7 +33,7 @@ Fontes: `docs/migrar-claude-para-codex-model-agnostic.md`, `docs/prompt-vs-texto
 
 **Skill piloto: `session-handoff` + um `prime` (leitura de `handoffs/latest.md`).** êâ° o mecanismo em que todo o texto se apoia e hoje sêÂ³ existe no Claude. Tarefa representativa: abrir sessêÂ£o nova no Codex, rodar prime, responder as 5 perguntas do readback citando arquivos.
 
-**Projeto piloto:** este prêÂ³prio repo (jêÂ¡ tem o nêÂºcleo) ou um projeto real que vocêÂª escolher. SugestêÂ£o: um projeto ARCKHê pequeno com `CLAUDE.md` prêÂ³prio.
+**Projeto piloto:** este prêÂ³prio repo (jêÂ¡ tem o nêÂºcleo) ou um projeto real que vocêÂª escolher. SugestêÂ£o: um projeto ARCKHÉ pequeno com `CLAUDE.md` prêÂ³prio.
 
 ## 5. Passos (ordem, cada um reversêÂ­vel)
 

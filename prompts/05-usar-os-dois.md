@@ -2,7 +2,7 @@
 
 Adaptado para o layout deste kit (`AGENTS.md`, `tasks/current.md`, `context/`, `handoffs/latest.md`,
 `handoffs/history/`) a partir do **"Use Both: Claude + Codex Workflow Kit"** de Prompt Advisers /
-Mark Kashef, licenêÂ§a MIT (Copyright (c) 2026 Prompt Advisers). Guia do kit publicado pelo ARCKHê:
+Mark Kashef, licenêÂ§a MIT (Copyright (c) 2026 Prompt Advisers). Guia do kit publicado pelo ARCKHÉ:
 <https://linnoff88-dev.github.io/arckhe-agente-claude-codex/ êÂ· repositêÂ³rio:
 <https://github.com/linnoff88-dev/use-both-claude-codex>. TraduêÂ§êÂ£o e adaptaêÂ§êÂ£o prêÂ³prias; o nêÂ­vel de
 geraêÂ§êÂ£o de imagem do kit ficou de fora.
