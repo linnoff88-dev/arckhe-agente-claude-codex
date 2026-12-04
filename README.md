@@ -175,7 +175,7 @@ O `prime` aceita esse caminho (usa exatamente esse snapshot; se houver um mais n
 | `prompts/02-build-agnostic-workspace.md` | Prompt B: criar ou adaptar um projeto pra ser portátil entre ferramentas (com add-ons pessoal / cliente) |
 | `prompts/03-readback-handoff.md` | prompts curtos de verificação e de handoff |
 | `prompts/04-quickstart-exemplos.md` | versões curtas em modo audit e exemplos preenchidos |
-| `prompts/05-usar-os-dois.md` | usar Claude e Codex juntos: quem faz o quê, planejar e criticar (máx. 2 rodadas), construir em branch e revisar o diff, meta com condição de parada, handoff/prime entre runtimes. Adaptado do kit MIT "Use Both" (Prompt Advisers / Mark Kashef): [guia](https://linnoff88-dev.github.io/arckhe-agente-claude-codex/guia/index.html) · [repo](https://github.com/linnoff88-dev/use-both-claude-codex) |
+| `prompts/05-usar-os-dois.md` | usar Claude e Codex juntos: quem faz o quê, planejar e criticar (máx. 2 rodadas), construir em branch e revisar o diff, meta com condição de parada, handoff/prime entre runtimes. Adaptado do kit MIT "Use Both" (Prompt Advisers / Mark Kashef): [guia](https://linnoff88-dev.github.io/arckhe-agente-claude-codex/guia/index.html) · [repo](https://github.com/linnoff88-dev/arckhe-use-both-claude-codex) |
 
 Preencha os campos entre colchetes, mantenha `MODE: audit` na primeira rodada, leia o plano que o agente devolve, e só então rode de novo com `MODE: implement`.
 
@@ -227,7 +227,7 @@ Testado em 13/10/2026: com o mesmo bloco de instruções, o Codex criou `context
 
 **Por isso o handoff tem hora certa.** Gravado com o cache quente, o handoff custa uma mensagem barata. Pedido depois que o cache venceu, ele próprio paga a releitura cheia. O `/compact` custa o mesmo, porque também lê tudo. Se o trabalho já está em arquivos (commits, pendências, CLAUDE.md), dá para fazer `/clear` + `/prime` sem handoff, e sai barato, porque o prime lê só o necessário. Só vale pagar a releitura quando há decisões que ficaram apenas na conversa.
 
-**Handoff automático por ociosidade.** O agente só roda quando chega uma mensagem, e os hooks disparam por evento, não por relógio: sem ajuda, nada grava o handoff enquanto você está em outra coisa. O hook `tools/hook-longrun.py` do projeto [execucao-longa](https://github.com/linnoff88-dev/execucao-longa) resolve isso no evento `Stop`, gravando com o `handoff-grava.py` da skill `session-handoff` deste kit:
+**Handoff automático por ociosidade.** O agente só roda quando chega uma mensagem, e os hooks disparam por evento, não por relógio: sem ajuda, nada grava o handoff enquanto você está em outra coisa. O hook `tools/hook-longrun.py` do projeto [execucao-longa](https://github.com/linnoff88-dev/arckhe-execucao-longa) resolve isso no evento `Stop`, gravando com o `handoff-grava.py` da skill `session-handoff` deste kit:
 
 1. Ao fim de cada resposta, com contexto ≥ 200 mil tokens (~20% da janela de 1M) e a pasta `handoffs/` no projeto, agenda um timer (`systemd-run --user`, um por sessão, refeito a cada resposta) para daqui a 45 min.
 2. Quando o timer dispara, o hook confere três coisas: a sessão continua parada, não há handoff desta sessão gravado até 5 min antes da última resposta, e o cache ainda vale (< 55 min).

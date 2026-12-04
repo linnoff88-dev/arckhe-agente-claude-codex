@@ -1,8 +1,8 @@
-# Auditoria Claude Code ê¢â â Codex ê¢â¬â 2026-09-16 11:39
+# Auditoria Claude Code → Codex — 2026-09-16 11:39
 
 Modo: audit (somente leitura). Host: Linux 6.14.0-1015-nvidia.
 
-## 1. VersêÂµes e raêÂ­zes
+## 1. Versões e raízes
 
 | Item | Valor |
 |---|---|
@@ -15,130 +15,130 @@ Modo: audit (somente leitura). Host: Linux 6.14.0-1015-nvidia.
 | ~/.claude/runbooks | 5 runbooks |
 | ~/.codex/skills | 29 skills |
 | ~/.agents/skills | 31 skills |
-| ~/projetos/dsh-skills (dsh-sandbox) | 3 skills (cêÂ³pias) |
-| ~/projetos/openpcbotv3/skills | 16 skills prêÂ³prias |
-| skills canêÂ´nicas no kit (skills/) | 2 |
-| Codex import nativo (CLI) | nêÂ£o existe no CLI ê¢â¬â sêÂ³ no app |
+| ~/projetos/dsh-skills (dsh-sandbox) | 3 skills (cópias) |
+| ~/projetos/openpcbotv3/skills | 16 skills próprias |
+| skills canônicas no kit (skills/) | 2 |
+| Codex import nativo (CLI) | não existe no CLI — só no app |
 
-## 2. Skills: gap Claude ê¢â â Codex
+## 2. Skills: gap Claude → Codex
 
-- JêÂ¡ nos dois: 29
-- SêÂ³ no Claude: 89
+- Já nos dois: 29
+- Só no Claude: 89
 
-### 2.1 ClassificaêÂ§êÂ£o automêÂ¡tica das que faltam no Codex
+### 2.1 Classificação automática das que faltam no Codex
 
-HeurêÂ­stica: skill que cita ferramenta MCP (`mcp__`), `AskUserQuestion`, `Agent(`, hooks ou plugins do Claude êÂ© marcada como *adaptador* ou *nativo*; o resto êÂ© *reutilizêÂ¡vel* (Markdown puro).
+Heurística: skill que cita ferramenta MCP (`mcp__`), `AskUserQuestion`, `Agent(`, hooks ou plugins do Claude é marcada como *adaptador* ou *nativo*; o resto é *reutilizável* (Markdown puro).
 
-| Skill | ClassificaêÂ§êÂ£o | Motivo |
+| Skill | Classificação | Motivo |
 |---|---|---|
-| 3d-animation-creator | reutilizêÂ¡vel | Markdown + scripts comuns |
-| agent-browser | reutilizêÂ¡vel | Markdown + scripts comuns |
-| agent-reach | reutilizêÂ¡vel | Markdown + scripts comuns |
-| algorithmic-art | reutilizêÂ¡vel | Markdown + scripts comuns |
-| animation-designer | reutilizêÂ¡vel | Markdown + scripts comuns |
-| anuncio-edita | reutilizêÂ¡vel | Markdown + scripts comuns |
-| audit-ablacao | reutilizêÂ¡vel | Markdown + scripts comuns |
-| auditor-video-ia | reutilizêÂ¡vel | Markdown + scripts comuns |
-| avaliar-erros-de-fluxos | reutilizêÂ¡vel | Markdown + scripts comuns |
+| 3d-animation-creator | reutilizável | Markdown + scripts comuns |
+| agent-browser | reutilizável | Markdown + scripts comuns |
+| agent-reach | reutilizável | Markdown + scripts comuns |
+| algorithmic-art | reutilizável | Markdown + scripts comuns |
+| animation-designer | reutilizável | Markdown + scripts comuns |
+| anuncio-edita | reutilizável | Markdown + scripts comuns |
+| audit-ablacao | reutilizável | Markdown + scripts comuns |
+| auditor-video-ia | reutilizável | Markdown + scripts comuns |
+| avaliar-erros-de-fluxos | reutilizável | Markdown + scripts comuns |
 | avatar-heygen-nei | adaptador | depende de MCP/conector do Claude |
-| beautiful-mermaid | reutilizêÂ¡vel | Markdown + scripts comuns |
-| brand-guidelines | reutilizêÂ¡vel | Markdown + scripts comuns |
-| capa-ARCKHÉ | reutilizêÂ¡vel | Markdown + scripts comuns |
-| clima | reutilizêÂ¡vel | Markdown + scripts comuns |
-| comfy | reutilizêÂ¡vel | Markdown + scripts comuns |
-| comfy-build | reutilizêÂ¡vel | Markdown + scripts comuns |
-| comfy-debug | reutilizêÂ¡vel | Markdown + scripts comuns |
-| comfy-deploy | reutilizêÂ¡vel | Markdown + scripts comuns |
-| comfy-director | reutilizêÂ¡vel | Markdown + scripts comuns |
+| beautiful-mermaid | reutilizável | Markdown + scripts comuns |
+| brand-guidelines | reutilizável | Markdown + scripts comuns |
+| capa-ARCKHÉ | reutilizável | Markdown + scripts comuns |
+| clima | reutilizável | Markdown + scripts comuns |
+| comfy | reutilizável | Markdown + scripts comuns |
+| comfy-build | reutilizável | Markdown + scripts comuns |
+| comfy-debug | reutilizável | Markdown + scripts comuns |
+| comfy-deploy | reutilizável | Markdown + scripts comuns |
+| comfy-director | reutilizável | Markdown + scripts comuns |
 | comfy-relay | adaptador | usa ferramenta/plugin exclusivo do Claude Code |
-| course-completer | reutilizêÂ¡vel | Markdown + scripts comuns |
-| design-dna | reutilizêÂ¡vel | Markdown + scripts comuns |
-| diretor-animacao | reutilizêÂ¡vel | Markdown + scripts comuns |
-| doc-coauthoring | reutilizêÂ¡vel | Markdown + scripts comuns |
-| dublagem-compasso | reutilizêÂ¡vel | Markdown + scripts comuns |
+| course-completer | reutilizável | Markdown + scripts comuns |
+| design-dna | reutilizável | Markdown + scripts comuns |
+| diretor-animacao | reutilizável | Markdown + scripts comuns |
+| doc-coauthoring | reutilizável | Markdown + scripts comuns |
+| dublagem-compasso | reutilizável | Markdown + scripts comuns |
 | espiona-ads | adaptador | depende de MCP/conector do Claude |
-| excalidraw-diagram-generator | reutilizêÂ¡vel | Markdown + scripts comuns |
+| excalidraw-diagram-generator | reutilizável | Markdown + scripts comuns |
 | fable-mindset | nativo | depende de hook |
-| filme | reutilizêÂ¡vel | Markdown + scripts comuns |
-| forja-reel | reutilizêÂ¡vel | Markdown + scripts comuns |
-| formato-curso-v4 | reutilizêÂ¡vel | Markdown + scripts comuns |
-| formato-curso-v5 | reutilizêÂ¡vel | Markdown + scripts comuns |
-| fs-seis-chapeus | reutilizêÂ¡vel | Markdown + scripts comuns |
-| generate | reutilizêÂ¡vel | Markdown + scripts comuns |
-| grill-me | reutilizêÂ¡vel | Markdown + scripts comuns |
+| filme | reutilizável | Markdown + scripts comuns |
+| forja-reel | reutilizável | Markdown + scripts comuns |
+| formato-curso-v4 | reutilizável | Markdown + scripts comuns |
+| formato-curso-v5 | reutilizável | Markdown + scripts comuns |
+| fs-seis-chapeus | reutilizável | Markdown + scripts comuns |
+| generate | reutilizável | Markdown + scripts comuns |
+| grill-me | reutilizável | Markdown + scripts comuns |
 | heygen-cli | adaptador | depende de MCP/conector do Claude |
 | heygen-mcp | adaptador | depende de MCP/conector do Claude |
-| heygen-video-nei | reutilizêÂ¡vel | Markdown + scripts comuns |
-| imagens-agnes | reutilizêÂ¡vel | Markdown + scripts comuns |
-| impeccable | reutilizêÂ¡vel | Markdown + scripts comuns |
-| ARCKHÉref-folder | reutilizêÂ¡vel | Markdown + scripts comuns |
-| ARCKHÉref-motioncomic | reutilizêÂ¡vel | Markdown + scripts comuns |
-| ARCKHÉref-quadrinho | reutilizêÂ¡vel | Markdown + scripts comuns |
-| ARCKHÉref-referencias | nêÂ£o resolvido | sem SKILL.md |
-| ARCKHÉref-serie | reutilizêÂ¡vel | Markdown + scripts comuns |
-| kling-3-0 | reutilizêÂ¡vel | Markdown + scripts comuns |
-| maestro-roteador | reutilizêÂ¡vel | Markdown + scripts comuns |
-| making-of-simulacao | reutilizêÂ¡vel | Markdown + scripts comuns |
-| making-of-tanque-ondas | reutilizêÂ¡vel | Markdown + scripts comuns |
-| mcp-builder | reutilizêÂ¡vel | Markdown + scripts comuns |
-| memory-audit | reutilizêÂ¡vel | Markdown + scripts comuns |
-| mestre-direcao-dinamica | reutilizêÂ¡vel | Markdown + scripts comuns |
-| os-coach | reutilizêÂ¡vel | Markdown + scripts comuns |
-| pixflow-motion | reutilizêÂ¡vel | Markdown + scripts comuns |
-| pixflow-trailer | reutilizêÂ¡vel | Markdown + scripts comuns |
-| pp-skool | reutilizêÂ¡vel | Markdown + scripts comuns |
+| heygen-video-nei | reutilizável | Markdown + scripts comuns |
+| imagens-agnes | reutilizável | Markdown + scripts comuns |
+| impeccable | reutilizável | Markdown + scripts comuns |
+| ARCKHÉref-folder | reutilizável | Markdown + scripts comuns |
+| ARCKHÉref-motioncomic | reutilizável | Markdown + scripts comuns |
+| ARCKHÉref-quadrinho | reutilizável | Markdown + scripts comuns |
+| ARCKHÉref-referencias | não resolvido | sem SKILL.md |
+| ARCKHÉref-serie | reutilizável | Markdown + scripts comuns |
+| kling-3-0 | reutilizável | Markdown + scripts comuns |
+| maestro-roteador | reutilizável | Markdown + scripts comuns |
+| making-of-simulacao | reutilizável | Markdown + scripts comuns |
+| making-of-tanque-ondas | reutilizável | Markdown + scripts comuns |
+| mcp-builder | reutilizável | Markdown + scripts comuns |
+| memory-audit | reutilizável | Markdown + scripts comuns |
+| mestre-direcao-dinamica | reutilizável | Markdown + scripts comuns |
+| os-coach | reutilizável | Markdown + scripts comuns |
+| pixflow-motion | reutilizável | Markdown + scripts comuns |
+| pixflow-trailer | reutilizável | Markdown + scripts comuns |
+| pp-skool | reutilizável | Markdown + scripts comuns |
 | printing-press | adaptador | depende de MCP/conector do Claude |
 | printing-press-catalog | adaptador | usa ferramenta/plugin exclusivo do Claude Code |
 | printing-press-import | adaptador | usa ferramenta/plugin exclusivo do Claude Code |
-| printing-press-output-review | reutilizêÂ¡vel | Markdown + scripts comuns |
+| printing-press-output-review | reutilizável | Markdown + scripts comuns |
 | printing-press-polish | adaptador | depende de MCP/conector do Claude |
 | printing-press-publish | adaptador | usa ferramenta/plugin exclusivo do Claude Code |
 | printing-press-reprint | adaptador | usa ferramenta/plugin exclusivo do Claude Code |
 | printing-press-retro | adaptador | usa ferramenta/plugin exclusivo do Claude Code |
 | printing-press-score | adaptador | usa ferramenta/plugin exclusivo do Claude Code |
-| property-360 | reutilizêÂ¡vel | Markdown + scripts comuns |
-| reel-edita-ARCKHÉ | reutilizêÂ¡vel | Markdown + scripts comuns |
-| reel-edita-linnoff88-dev | reutilizêÂ¡vel | Markdown + scripts comuns |
-| remotion | reutilizêÂ¡vel | Markdown + scripts comuns |
-| remotion-best-practices | reutilizêÂ¡vel | Markdown + scripts comuns |
-| roteirista-ARCKHÉ | reutilizêÂ¡vel | Markdown + scripts comuns |
-| roteiro | reutilizêÂ¡vel | Markdown + scripts comuns |
-| scroll-film-studio | reutilizêÂ¡vel | Markdown + scripts comuns |
-| seedance-loop-prompt | reutilizêÂ¡vel | Markdown + scripts comuns |
-| session-statusline | reutilizêÂ¡vel | Markdown + scripts comuns |
+| property-360 | reutilizável | Markdown + scripts comuns |
+| reel-edita-ARCKHÉ | reutilizável | Markdown + scripts comuns |
+| reel-edita-linnoff88-dev | reutilizável | Markdown + scripts comuns |
+| remotion | reutilizável | Markdown + scripts comuns |
+| remotion-best-practices | reutilizável | Markdown + scripts comuns |
+| roteirista-ARCKHÉ | reutilizável | Markdown + scripts comuns |
+| roteiro | reutilizável | Markdown + scripts comuns |
+| scroll-film-studio | reutilizável | Markdown + scripts comuns |
+| seedance-loop-prompt | reutilizável | Markdown + scripts comuns |
+| session-statusline | reutilizável | Markdown + scripts comuns |
 | silver-platter | nativo | depende de hook |
-| skill-creator | reutilizêÂ¡vel | Markdown + scripts comuns |
-| theme-factory | reutilizêÂ¡vel | Markdown + scripts comuns |
+| skill-creator | reutilizável | Markdown + scripts comuns |
+| theme-factory | reutilizável | Markdown + scripts comuns |
 | ugc-seedance25 | adaptador | depende de MCP/conector do Claude |
-| videoanima | reutilizêÂ¡vel | Markdown + scripts comuns |
-| video-demonstrativo | reutilizêÂ¡vel | Markdown + scripts comuns |
-| video-explicativo | reutilizêÂ¡vel | Markdown + scripts comuns |
-| video-ia | reutilizêÂ¡vel | Markdown + scripts comuns |
-| video-plan-editor | reutilizêÂ¡vel | Markdown + scripts comuns |
-| videoprodutor | reutilizêÂ¡vel | Markdown + scripts comuns |
-| videos-agnes | reutilizêÂ¡vel | Markdown + scripts comuns |
-| videos-cursos-ARCKHÉ | reutilizêÂ¡vel | Markdown + scripts comuns |
-| web-artifacts-builder | reutilizêÂ¡vel | Markdown + scripts comuns |
+| videoanima | reutilizável | Markdown + scripts comuns |
+| video-demonstrativo | reutilizável | Markdown + scripts comuns |
+| video-explicativo | reutilizável | Markdown + scripts comuns |
+| video-ia | reutilizável | Markdown + scripts comuns |
+| video-plan-editor | reutilizável | Markdown + scripts comuns |
+| videoprodutor | reutilizável | Markdown + scripts comuns |
+| videos-agnes | reutilizável | Markdown + scripts comuns |
+| videos-cursos-ARCKHÉ | reutilizável | Markdown + scripts comuns |
+| web-artifacts-builder | reutilizável | Markdown + scripts comuns |
 | website-intelligence | adaptador | depende de MCP/conector do Claude |
 
 ### 2.2 Terceiro e quarto executores
 
-| Destino | Skills | SêÂ³ lêÂ¡ (nêÂ£o canêÂ´nicas) |
+| Destino | Skills | Só lá (não canônicas) |
 |---|---|---|
 | dsh | 3 | capa-ARCKHÉ formato-curso-v2 formato-curso-v5  |
 | v3 | 16 | agnes-video analisevideo daily file-intel gmail google-calendar ARCKHÉvox kling mkivideos musica skool-classroom skool-transcribe slack tldr vault-setup  |
 
 ## 3. Comandos, subagentes, hooks, plugins
 
-| Ativo Claude | Qtd | Destino Codex | ClassificaêÂ§êÂ£o |
+| Ativo Claude | Qtd | Destino Codex | Classificação |
 |---|---|---|---|
-| slash commands (~/.claude/commands) | 0 | skills | reutilizêÂ¡vel (vazio hoje) |
-| subagentes (~/.claude/agents) | 7 | sem equivalente 1:1 | nativo ê¢â¬â virar skill de 'papel' ou prompt |
-| hooks (settings.json) | 2 | ~/.codex/hooks.json | adaptador ê¢â¬â eventos diferem (Codex: PostToolUse, Stop) |
+| slash commands (~/.claude/commands) | 0 | skills | reutilizável (vazio hoje) |
+| subagentes (~/.claude/agents) | 7 | sem equivalente 1:1 | nativo — virar skill de 'papel' ou prompt |
+| hooks (settings.json) | 2 | ~/.codex/hooks.json | adaptador — eventos diferem (Codex: PostToolUse, Stop) |
 | plugins (enabledPlugins) | 7 | codex plugin | nativo |
-| runbooks (~/.claude/runbooks) | 5 | context/ do projeto | reutilizêÂ¡vel |
-| CLAUDE.md global | 1 | AGENTS.md (+ resêÂ­duo Claude) | adaptador ê¢â¬â ver scripts/adapt-instructions.sh |
-| memêÂ³ria (~/.claude/projects/*/memory) | 227 projetos | context/ + handoffs/ | promoêÂ§êÂ£o manual, nunca cêÂ³pia em massa |
+| runbooks (~/.claude/runbooks) | 5 | context/ do projeto | reutilizável |
+| CLAUDE.md global | 1 | AGENTS.md (+ resíduo Claude) | adaptador — ver scripts/adapt-instructions.sh |
+| memória (~/.claude/projects/*/memory) | 227 projetos | context/ + handoffs/ | promoção manual, nunca cópia em massa |
 
 ## 4. Hooks do Codex hoje
 
@@ -153,12 +153,12 @@ HeurêÂ­stica: skill que cita ferramenta MCP (`mcp__`), `AskUserQuestion`, `
 }
 ```
 
-## 5. MCP (sêÂ³ nomes, sem valores)
+## 5. MCP (só nomes, sem valores)
 
 - Claude (~/.claude.json global): magnific, metricool
 - Codex (config.toml [mcp_servers]): magnific metricool 
 
-## 6. NêÂ£o rodado / limitaêÂ§êÂµes
+## 6. Não rodado / limitações
 
-- Nenhum teste de comportamento foi executado por este script. Use `scripts/readback-test.sh` para evidêÂªncia real.
-- ClassificaêÂ§êÂ£o de skills êÂ© heurêÂ­stica por grep; revisar antes de migrar.
+- Nenhum teste de comportamento foi executado por este script. Use `scripts/readback-test.sh` para evidência real.
+- Classificação de skills é heurística por grep; revisar antes de migrar.
