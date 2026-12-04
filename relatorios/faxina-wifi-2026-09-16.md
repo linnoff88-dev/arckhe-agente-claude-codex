@@ -2,10 +2,10 @@
 
 Total: 21 linhas. Meta: AGENTS.md enxuto (regras estáveis, < 150 linhas); o resto vai pra `context/`.
 
-| Seçêo | Linhas | Destino proposto | Motivo |
+| Seção | Linhas | Destino proposto | Motivo |
 |---|---|---|---|
-| CLAUDE.md — projeto wifi | 1 | revisar | nêo classificado pela heurística |
-| Self-learning | 3 | revisar | nêo classificado pela heurística |
+| CLAUDE.md — projeto wifi | 1 | revisar | não classificado pela heurística |
+| Self-learning | 3 | revisar | não classificado pela heurística |
 | Lessons | 7 | AGENTS.md (fica) | regra estável |
 | Google (Gmail + Calendar): credencial, contas e como autoriz | 6 | AGENTS.md (fica) | regra estável |
 

@@ -2,17 +2,17 @@
 ## Projeto e escopo
 ## Objetivo atual
 ## Estado aceito
-## Proposto / tentado, nêo confirmado
+## Proposto / tentado, não confirmado
 ## Decisões
-## Nêo fazer (restrições e travas)
+## Não fazer (restrições e travas)
 ## Arquivos alterados
-## Verificaçêo
+## Verificação
 - Rodado: `<comando exato>` → <resultado observado>
-- Nêo rodado: <check> — <motivo> (nunca marcar como passou)
-## Estado em execuçêo
+- Não rodado: <check> — <motivo> (nunca marcar como passou)
+## Estado em execução
 ## Perguntas abertas e adiados
 ## Pela metade
-## Próxima açêo exata
+## Próxima ação exata
 ## Mapa de retomada
 ## Checagem de compartilhamento
 - Sem segredos, tokens, cookies, dados pessoais ou endpoints privados: <sim / o que foi omitido>

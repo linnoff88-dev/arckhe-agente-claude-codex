@@ -11,20 +11,20 @@ O repositório GitHub <dono>/<repo> (privado) é a única fonte da verdade sobre
 Você acessa por conector (GitHub) ou, se estiver rodando no computador, pela pasta clonada.
 
 LER (antes de qualquer tarefa)
-1. Pegue a versêo mais nova da branch main (no computador: git pull origin main), mesmo que já tenha uma cópia.
+1. Pegue a versão mais nova da branch main (no computador: git pull origin main), mesmo que já tenha uma cópia.
 2. Leia nesta ordem: AGENTS.md → context/overview.md → context/current-state.md → tasks/current.md → handoffs/latest.md.
 3. Se a sua memória ou o chat discordar do repositório, vale o repositório. Avise a diferença.
 
 ESCREVER
-- Só altere um arquivo de contexto quando eu pedir, ou quando a tarefa produzir uma decisêo ou fato durável.
+- Só altere um arquivo de contexto quando eu pedir, ou quando a tarefa produzir uma decisão ou fato durável.
 - Depois de alterar: commit na main com mensagem curta dizendo o que mudou e por quê, e push na hora.
 - Se o push for recusado: pegue a main de novo, resolva o conflito e envie. Se resolver exigir julgamento
   (dois textos diferentes para a mesma coisa), pare e me pergunte.
 - Ao terminar, diga quais arquivos mudou, em uma linha cada.
 
-NêO FAZER
-- Nêo apagar nem renomear arquivos sem eu pedir.
-- Nêo guardar senhas, chaves de API ou dados pessoais de clientes no repositório.
-- Nêo deixar o que aprendeu só na memória do app: se for regra, vira linha no AGENTS.md;
+Não FAZER
+- Não apagar nem renomear arquivos sem eu pedir.
+- Não guardar senhas, chaves de API ou dados pessoais de clientes no repositório.
+- Não deixar o que aprendeu só na memória do app: se for regra, vira linha no AGENTS.md;
   se for procedimento, vira skill em .agents/skills/; se for fato, vai para context/.
 ```
