@@ -284,7 +284,7 @@ Todos os consumidores atuais leem `latest.md` como documento:
 Um ponteiro quebraria esses leitores ou exigiria mudar todos. A cópia custa um arquivo duplicado por sessão e dá o mesmo ganho que importa: nenhum handoff se perde.
 
 ## Origem
-Adaptado do kit MIT "Use Both: Claude + Codex Workflow Kit" (Prompt Advisers / Mark Kashef), que usa `handoff/history/` + `handoff/LATEST.md` como ponteiro. Guia: https://inematds.github.io/use-both-claude-codex/guia/
+Adaptado do kit MIT "Use Both: Claude + Codex Workflow Kit" (Prompt Advisers / Mark Kashef), que usa `handoff/history/` + `handoff/LATEST.md` como ponteiro. Guia: https://linnoff88-dev.github.io/arckhe-use-both-claude-codex/guia/
  M AGENTS.md
  M README.md
  M context/current-state.md
@@ -600,7 +600,7 @@ Todos os consumidores atuais leem `latest.md` como documento:
 Um ponteiro quebraria esses leitores ou exigiria mudar todos. A cópia custa um arquivo duplicado por sessão e dá o mesmo ganho que importa: nenhum handoff se perde.
 
 ## Origem
-Adaptado do kit MIT "Use Both: Claude + Codex Workflow Kit" (Prompt Advisers / Mark Kashef), que usa `handoff/history/` + `handoff/LATEST.md` como ponteiro. Guia: https://inematds.github.io/use-both-claude-codex/guia/
+Adaptado do kit MIT "Use Both: Claude + Codex Workflow Kit" (Prompt Advisers / Mark Kashef), que usa `handoff/history/` + `handoff/LATEST.md` como ponteiro. Guia: https://linnoff88-dev.github.io/arckhe-use-both-claude-codex/guia/
  M AGENTS.md
  M README.md
  M context/current-state.md
