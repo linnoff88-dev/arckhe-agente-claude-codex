@@ -348,17 +348,17 @@ exec
 
 
 codex
-1. **Objetivo e aceite — documentados:** validar a skill `session-handoff` portada para Codex via polyskill, com readback nos dois runtimes. [tasks/current.md](/home/nmaldaner/projetos/agente-claude-codex/tasks/current.md) exige respostas citando instruções, tarefa e handoff, além de `drift` sem DRIFT. [PLANO.md](/home/nmaldaner/projetos/agente-claude-codex/PLANO.md) acrescenta: cópia isolada passando `scripts/check.sh` e Claude continuando funcional, sem remoções.
+1. **Objetivo e aceite — documentados:** validar a skill `session-handoff` portada para Codex via polyskill, com readback nos dois runtimes. [tasks/current.md](/home/nmaldaner/projetos/arckhe-agente-claude-codex/tasks/current.md) exige respostas citando instruções, tarefa e handoff, além de `drift` sem DRIFT. [PLANO.md](/home/nmaldaner/projetos/arckhe-agente-claude-codex/PLANO.md) acrescenta: cópia isolada passando `scripts/check.sh` e Claude continuando funcional, sem remoções.
 
-2. **Regra importante — fonte exata:** modo **audit por padrão**, sem apagar nem copiar em massa configurações dos runtimes; instalação de skill exige backup prévio. Fonte: [AGENTS.md](/home/nmaldaner/projetos/agente-claude-codex/AGENTS.md).
+2. **Regra importante — fonte exata:** modo **audit por padrão**, sem apagar nem copiar em massa configurações dos runtimes; instalação de skill exige backup prévio. Fonte: [AGENTS.md](/home/nmaldaner/projetos/arckhe-agente-claude-codex/AGENTS.md).
 
-3. **Última decisão aceita:** não encontrei registro de decisão aceita. O único arquivo em `context/decisions/`, [2026-09-13-docs-fora-do-git.md](/home/nmaldaner/projetos/agente-claude-codex/context/decisions/2026-09-13-docs-fora-do-git.md), está como **“proposta (aguarda dono)”**. Manter `docs/` fora do git já é regra vigente em `AGENTS.md`, mas isso não comprova aceite da proposta.
+3. **Última decisão aceita:** não encontrei registro de decisão aceita. O único arquivo em `context/decisions/`, [2026-09-13-docs-fora-do-git.md](/home/nmaldaner/projetos/arckhe-agente-claude-codex/context/decisions/2026-09-13-docs-fora-do-git.md), está como **“proposta (aguarda dono)”**. Manter `docs/` fora do git já é regra vigente em `AGENTS.md`, mas isso não comprova aceite da proposta.
 
 4. **Próxima ação — documentada:** Nei escolher o projeto piloto e definir publicação privada/pública; depois executar `scripts/sync-skills.sh import session-handoff`. Fonte: `tasks/current.md`. **Inferência:** também será necessário restaurar ou produzir o handoff para cumprir integralmente o readback.
 
 5. **Problemas encontrados:**
    - **Falhou:** leitura de `handoffs/latest.md`; arquivo ausente. Existe apenas o modelo em `template/handoffs/latest.md`.
-   - **Conflito documental:** `PLANO.md` diz que nenhum readback foi rodado; [context/current-state.md](/home/nmaldaner/projetos/agente-claude-codex/context/current-state.md) diz que a primeira execução ocorreu, apontando para o handoff ausente. O relatório Codex contém a sessão atual em andamento, não comprova aprovação anterior.
+   - **Conflito documental:** `PLANO.md` diz que nenhum readback foi rodado; [context/current-state.md](/home/nmaldaner/projetos/arckhe-agente-claude-codex/context/current-state.md) diz que a primeira execução ocorreu, apontando para o handoff ausente. O relatório Codex contém a sessão atual em andamento, não comprova aprovação anterior.
    - **Ambiguidade:** os grupos de skills no plano somam 94, embora o gap declarado seja 89; sobreposição não é explicada.
    - **Observado:** `scripts/readback-test.sh` já aparece modificado no git; não determinei autoria.
    - **Não rodado:** validação dos runtimes, drift e teste da cópia isolada. Versões e inventários são fatos registrados, não revalidados nesta leitura. Não observei impedimento de permissão; a lacuna é o arquivo ausente.
@@ -368,17 +368,17 @@ hook: Stop
 hook: Stop Completed
 tokens used
 15,681
-1. **Objetivo e aceite — documentados:** validar a skill `session-handoff` portada para Codex via polyskill, com readback nos dois runtimes. [tasks/current.md](/home/nmaldaner/projetos/agente-claude-codex/tasks/current.md) exige respostas citando instruções, tarefa e handoff, além de `drift` sem DRIFT. [PLANO.md](/home/nmaldaner/projetos/agente-claude-codex/PLANO.md) acrescenta: cópia isolada passando `scripts/check.sh` e Claude continuando funcional, sem remoções.
+1. **Objetivo e aceite — documentados:** validar a skill `session-handoff` portada para Codex via polyskill, com readback nos dois runtimes. [tasks/current.md](/home/nmaldaner/projetos/arckhe-agente-claude-codex/tasks/current.md) exige respostas citando instruções, tarefa e handoff, além de `drift` sem DRIFT. [PLANO.md](/home/nmaldaner/projetos/arckhe-agente-claude-codex/PLANO.md) acrescenta: cópia isolada passando `scripts/check.sh` e Claude continuando funcional, sem remoções.
 
-2. **Regra importante — fonte exata:** modo **audit por padrão**, sem apagar nem copiar em massa configurações dos runtimes; instalação de skill exige backup prévio. Fonte: [AGENTS.md](/home/nmaldaner/projetos/agente-claude-codex/AGENTS.md).
+2. **Regra importante — fonte exata:** modo **audit por padrão**, sem apagar nem copiar em massa configurações dos runtimes; instalação de skill exige backup prévio. Fonte: [AGENTS.md](/home/nmaldaner/projetos/arckhe-agente-claude-codex/AGENTS.md).
 
-3. **Última decisão aceita:** não encontrei registro de decisão aceita. O único arquivo em `context/decisions/`, [2026-09-13-docs-fora-do-git.md](/home/nmaldaner/projetos/agente-claude-codex/context/decisions/2026-09-13-docs-fora-do-git.md), está como **“proposta (aguarda dono)”**. Manter `docs/` fora do git já é regra vigente em `AGENTS.md`, mas isso não comprova aceite da proposta.
+3. **Última decisão aceita:** não encontrei registro de decisão aceita. O único arquivo em `context/decisions/`, [2026-09-13-docs-fora-do-git.md](/home/nmaldaner/projetos/arckhe-agente-claude-codex/context/decisions/2026-09-13-docs-fora-do-git.md), está como **“proposta (aguarda dono)”**. Manter `docs/` fora do git já é regra vigente em `AGENTS.md`, mas isso não comprova aceite da proposta.
 
 4. **Próxima ação — documentada:** Nei escolher o projeto piloto e definir publicação privada/pública; depois executar `scripts/sync-skills.sh import session-handoff`. Fonte: `tasks/current.md`. **Inferência:** também será necessário restaurar ou produzir o handoff para cumprir integralmente o readback.
 
 5. **Problemas encontrados:**
    - **Falhou:** leitura de `handoffs/latest.md`; arquivo ausente. Existe apenas o modelo em `template/handoffs/latest.md`.
-   - **Conflito documental:** `PLANO.md` diz que nenhum readback foi rodado; [context/current-state.md](/home/nmaldaner/projetos/agente-claude-codex/context/current-state.md) diz que a primeira execução ocorreu, apontando para o handoff ausente. O relatório Codex contém a sessão atual em andamento, não comprova aprovação anterior.
+   - **Conflito documental:** `PLANO.md` diz que nenhum readback foi rodado; [context/current-state.md](/home/nmaldaner/projetos/arckhe-agente-claude-codex/context/current-state.md) diz que a primeira execução ocorreu, apontando para o handoff ausente. O relatório Codex contém a sessão atual em andamento, não comprova aprovação anterior.
    - **Ambiguidade:** os grupos de skills no plano somam 94, embora o gap declarado seja 89; sobreposição não é explicada.
    - **Observado:** `scripts/readback-test.sh` já aparece modificado no git; não determinei autoria.
    - **Não rodado:** validação dos runtimes, drift e teste da cópia isolada. Versões e inventários são fatos registrados, não revalidados nesta leitura. Não observei impedimento de permissão; a lacuna é o arquivo ausente.
